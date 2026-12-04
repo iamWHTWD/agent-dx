@@ -1,0 +1,43 @@
+platform/coordinator/tests/storage.rs
+  s_a3812cd013d54e::t_b4821bcc8ba965 32-33
+platform/coordinator/tests/on_demand/source_session.rs
+  s_a3812cd013d54e::t_5bbd7a16dbc16d 367-370,378-381,386-391,396,400-408,414-415,422-428,449-451,456,468-471,479-482,490-491,496-500,507-508,513-517
+  s_a3812cd013d54e::t_74f80557fc6faf 429-432,437-442,457,462-463
+  s_a3812cd013d54e::t_5d754e94e66d60 371-377,382-385,392-395,397-399,409-413,416-421,433-436,443-448,452-455,458-461,464-467,472-478,483-489,492-495,501-506,509-512
+  s_a3812cd013d54e::t_e1e82478d475de 365-366
+platform/coordinator/src/storage/upgrade.rs
+  s_a3812cd013d54e::t_5b17fdf6ea9f81 148-154,424-444,660
+  s_a3812cd013d54e::t_1a3e056932c758 19-27,238,458,461,633-658
+  s_a3812cd013d54e::t_b3f717ee8cdac7 659,661
+platform/coordinator/tests/common/redis_proxy.rs
+  s_a3812cd013d54e::t_b4821bcc8ba965 6,93-99
+  s_a3812cd013d54e::t_5f3550dbf73f89 1-5,7-92,100-181
+platform/coordinator/src/rpc/upgrade.rs
+  s_a3812cd013d54e::t_1a3e056932c758 676-677
+  s_a3812cd013d54e::t_5b17fdf6ea9f81 340-348,571-573,661-675,678-681,692-699,701-709,1373-1376,1388,1417
+platform/coordinator/tests/storage/transport_recovery.rs
+  s_a3812cd013d54e::t_b4821bcc8ba965 4
+  s_a3812cd013d54e::t_5f3550dbf73f89 11
+platform/coordinator/tests/on_demand.rs
+  s_a3812cd013d54e::t_5f3550dbf73f89 545-546
+  s_a3812cd013d54e::t_5d754e94e66d60 7-8,547-553
+platform/api/http/node-upgrades.md
+  s_a3812cd013d54e::t_9b66c6e9778a72 128-131
+  s_a3812cd013d54e::t_81825ea8316930 114-124
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "8bbb70a7d1cf99c4023e7652f2f34c8bd686e99a",
+  "prompts": {},
+  "sessions": {
+    "s_a3812cd013d54e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a167bf-f21f-7162-b623-da7daeda4712",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}
