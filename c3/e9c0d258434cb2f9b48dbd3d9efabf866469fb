@@ -1,0 +1,85 @@
+platform/coordinator/src/storage/upgrade.rs
+  s_a3812cd013d54e::t_665b7dbd16457d 62-64,82,122,136-138,331-333
+  s_a3812cd013d54e::t_d73576e61598b5 388-399,401-416,418
+  s_a3812cd013d54e::t_f2375d0284cac5 170-172,400
+platform/coordinator/src/storage/claims.rs
+  s_a3812cd013d54e::t_8ed087dac49047 134-137,330-332,497-500,507-563
+platform/coordinator/tests/on_demand.rs
+  s_a3812cd013d54e::t_8df92d28d81e74 85,108-110,384-392,427-430,722-726,731
+platform/coordinator/tests/on_demand/source_session.rs
+  s_a3812cd013d54e::t_f6d4a39c7ad04a 42
+  s_a3812cd013d54e::t_39e6b19648be00 5-41,43-268
+platform/coordinator/src/storage.rs
+  s_a3812cd013d54e::t_665b7dbd16457d 2110-2112
+  s_a3812cd013d54e::t_d73576e61598b5 939,1878-1881
+  s_a3812cd013d54e::t_ba07e10f215943 927,936-938,940-941,981
+platform/coordinator/src/rpc/claims.rs
+  s_a3812cd013d54e::t_133ef2ca6e690b 598-603,614-618
+  s_a3812cd013d54e::t_f6d4a39c7ad04a 610-613
+platform/coordinator/src/storage/node_retirement.rs
+  s_a3812cd013d54e::t_fb81de5385e307 50-53
+  s_a3812cd013d54e::t_d73576e61598b5 161-164
+platform/coordinator/src/rpc/upgrade.rs
+  s_a3812cd013d54e::t_d89ab93355a0b8 363-364,418,482,517,565-566,724-725,856,1115,1138-1140,1161,1167-1175,1184-1195,1197-1203,1205-1209,1293,1535-1553,1555-1571,2799
+  s_a3812cd013d54e::t_a36bc06d3ac3a2 1211,2933,2944,2949
+  s_a3812cd013d54e::t_bcc753203b2cbd 1761
+  s_a3812cd013d54e::t_0e8344e6904d62 2931-2932,2934-2937,2943,2945-2947,2952-2969
+  s_a3812cd013d54e::t_49b654c626890b 483-484,518,567,1554,2145-2146
+  s_a3812cd013d54e::t_f2375d0284cac5 121-131,134-155,160-206,726-741,1572-1573,2970-3075
+  s_a3812cd013d54e::t_90490cb87974c0 655,1196
+  s_a3812cd013d54e::t_ae1a94226b4e08 156-159,742-768
+  s_a3812cd013d54e::t_38b3155514048b 1137
+  s_a3812cd013d54e::t_ca5b1ee9bc688a 2938-2942,2948,2950-2951
+  s_a3812cd013d54e::t_93f94fccdd0903 769-788
+  s_a3812cd013d54e::t_d73576e61598b5 51-67,132-133,487-492,568-571,1177-1180,1213-1217,1231-1233
+  s_a3812cd013d54e::t_8e562ef473674d 941
+  s_a3812cd013d54e::t_1ed90196783359 1133-1134
+  s_a3812cd013d54e::t_665b7dbd16457d 14-15,68-73,485-486,1176,1181-1183,1204,1210,1212,1218,1234-1235
+  s_a3812cd013d54e::t_ad0d9388a0ea15 1135-1136
+  s_a3812cd013d54e::t_6b5c307da2cb66 1755
+  s_a3812cd013d54e::t_adb87ef2c3ef46 2143-2144
+  s_a3812cd013d54e::t_fcf9517d03dc24 1574-1582
+platform/api/http/node-upgrades.md
+  s_a3812cd013d54e::t_02414fc6a3acbf 110-115
+  s_a3812cd013d54e::t_d73576e61598b5 93-109,119
+  s_a3812cd013d54e::t_f2375d0284cac5 58,300,306,309-310
+  s_a3812cd013d54e::t_d89ab93355a0b8 295-299
+  s_a3812cd013d54e::t_5271784ff2b03c 301-305,308
+  s_a3812cd013d54e::t_e2f6045d88fadd 19,62,116-118
+  s_a3812cd013d54e::t_af6cd6a8ea5351 307
+docs/deployment/coordinator-autoscaling.md
+  s_a3812cd013d54e::t_3b4533ed2b5171 115-117,131-136
+platform/coordinator/tests/storage/dormancy.rs
+  s_a3812cd013d54e::t_b81dd5c83cf61d 525-527,532,541,545-550,559-565,578-579
+  s_a3812cd013d54e::t_d73576e61598b5 528-531,533-540,542-544,566-577
+  s_a3812cd013d54e::t_fb81de5385e307 551-558
+  s_a3812cd013d54e::t_d9087d1b9f9c2c 523-524
+platform/coordinator/src/rpc/volumes.rs
+  s_a3812cd013d54e::t_571b4c2d58eec6 600
+platform/coordinator/tests/storage/master_upgrade.rs
+  s_a3812cd013d54e::t_f2375d0284cac5 162-248
+platform/coordinator/src/rpc.rs
+  s_a3812cd013d54e::t_02414fc6a3acbf 3171-3186
+  s_a3812cd013d54e::t_6740628f7d1c53 293,3167-3170,3187-3190,3194
+platform/coordinator/src/rpc/autoscaling.rs
+  s_a3812cd013d54e::t_2279be0675470a 9,34-47,54,66,73-76
+  s_a3812cd013d54e::t_f5d2b54e972407 48,65
+  s_a3812cd013d54e::t_1d3093b613f3ca 49-52,55-64,67-72
+  s_a3812cd013d54e::t_78e3dec3b5abf2 53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c3e9c0d258434cb2f9b48dbd3d9efabf866469fb",
+  "prompts": {},
+  "sessions": {
+    "s_a3812cd013d54e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a167bf-f21f-7162-b623-da7daeda4712",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": null
+    }
+  }
+}
