@@ -1,0 +1,37 @@
+platform/coordinator/tests/on_demand/source_session.rs
+  s_a3812cd013d54e::t_f13e41e1606cdc 293
+  s_a3812cd013d54e::t_292e15b7fd2a8c 271,278-280,285-292,299-301,308-310,318-322,329-331,354-357,362-364
+  s_a3812cd013d54e::t_a9cf59e7c654e6 281-284,302-307,311-317,323-328,332-341,343-353,358-361
+  s_a3812cd013d54e::t_3c30041c643d76 272-277,294-298,342
+  s_a3812cd013d54e::t_0e49bbe7360353 269-270
+platform/coordinator/src/rpc/upgrade.rs
+  s_a3812cd013d54e::t_93f94fccdd0903 3146-3157
+  s_a3812cd013d54e::t_cbd996665a0656 1387-1388
+  s_a3812cd013d54e::t_a36bc06d3ac3a2 588,743-787,1212,1228-1232,1236,1325,1331-1337,1376-1386,1389-1394,1408-1412
+  s_a3812cd013d54e::t_b9ae1d269f0103 156-159,2970,2981,2986
+platform/coordinator/tests/on_demand/retarget.rs
+  s_a3812cd013d54e::t_3bbe9b5ef1e525 596
+  s_a3812cd013d54e::t_d275324bcd2cd4 70-73,85-88,145-168
+  s_a3812cd013d54e::t_74761ac98d40ca 57,60-61,78,89,93-121,144,171
+  s_a3812cd013d54e::t_2cdb6d4bc6ea1d 137-143
+  s_a3812cd013d54e::t_5112785ae646b7 8-56,79-83,90-92,122-136,172-186,603-611
+  s_a3812cd013d54e::t_2bb3bf3b7ebd8a 6-7,58-59,62-69,74-77,84,169-170
+platform/api/http/node-upgrades.md
+  s_a3812cd013d54e::t_738b81e49c1de9 110-115,301-308
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "32596a97d9284ce98bbb2dd8c6db117d2ff34588",
+  "prompts": {},
+  "sessions": {
+    "s_a3812cd013d54e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a167bf-f21f-7162-b623-da7daeda4712",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": null
+    }
+  }
+}
