@@ -1,0 +1,52 @@
+platform/coordinator/src/storage.rs
+  s_a3812cd013d54e::t_342e2324bed5fd 56
+platform/coordinator/tests/on_demand/source_session.rs
+  s_a3812cd013d54e::t_4bc674fc83ea6b 367-368,372-373,378-382,385-393,396-410,412-413,417-419,425-426,434-435,440-444,450-453,462,467-468,473-475,482,520-524
+  s_a3812cd013d54e::t_1378138d62aaeb 498-504,513-514
+  s_a3812cd013d54e::t_bfaf39a3cfda13 369,439,456-460,463-466,506-509
+  s_a3812cd013d54e::t_1bff26ec2203a2 370-371,374-377,383-384,414-416,420-424,427-433,436-438,445-449,469-472,476-481,485-495,497,505,510-511,516-519
+  s_a3812cd013d54e::t_c1a65327cd25ea 394-395,483-484,512,515
+  s_a3812cd013d54e::t_cf865e3d96b530 411,454-455,461,496
+platform/coordinator/src/rpc/node_retirement.rs
+  s_a3812cd013d54e::t_8b6b74da9ed9a4 13,15-20,81-90
+  s_a3812cd013d54e::t_3c9484f5abbe60 66,78,91
+platform/coordinator/src/rpc/upgrade.rs
+  s_a3812cd013d54e::t_8b6b74da9ed9a4 487-491,493-495,514-519,1289-1292,1294-1298,1304-1308,1323-1326,1330-1336,1342-1343
+  s_a3812cd013d54e::t_342e2324bed5fd 3,47-57,434,492,496-498,550,1280,1285-1288,1293,1299-1303,1309-1314,1327-1329,1337-1338
+  s_a3812cd013d54e::t_0c310943db5d9f 1315-1322
+platform/api/http/node-upgrades.md
+  s_a3812cd013d54e::t_a43d9925998878 152-154
+  s_a3812cd013d54e::t_5bb95014e89e2c 63,126,135-140,142-151,155-160
+  s_a3812cd013d54e::t_75e0887aff17a6 141
+  s_a3812cd013d54e::t_fce0c6e87bdd83 161
+platform/coordinator/tests/storage/dormancy.rs
+  s_a3812cd013d54e::t_6f4671e2c1189b 526-547
+  s_a3812cd013d54e::t_1bca955311261b 549-613
+  s_a3812cd013d54e::t_ec98156add2ac9 523-525,548,614-615
+platform/coordinator/src/storage/upgrade.rs
+  s_a3812cd013d54e::t_342e2324bed5fd 60-67,83-84,103,144,160
+  s_a3812cd013d54e::t_8b6b74da9ed9a4 161-166,449-450
+  s_a3812cd013d54e::t_3c9484f5abbe60 167-170
+  s_a3812cd013d54e::t_6b512410538dc9 446-448,451
+platform/coordinator/src/storage/node_retirement.rs
+  s_a3812cd013d54e::t_3c9484f5abbe60 52,142-143,207-208
+  s_a3812cd013d54e::t_2f875228a8a26c 200-201,203,205-206
+  s_a3812cd013d54e::t_7e4a3d6c8870af 127-129,134-141,144,153-156,159-165,173-174,182-185,189-192,198-199,202,204,209-211,215,219-220,259-260
+  s_a3812cd013d54e::t_8b6b74da9ed9a4 130-133,145-152,157-158,166-172,175-181,186-188,193-197,212-214,216-218,255-258
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f45e08c4da0f07bc99aed0786a63aaff66b108e1",
+  "prompts": {},
+  "sessions": {
+    "s_a3812cd013d54e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a167bf-f21f-7162-b623-da7daeda4712",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}
