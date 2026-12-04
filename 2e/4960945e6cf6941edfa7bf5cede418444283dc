@@ -1,0 +1,62 @@
+platform/coordinator/tests/storage/dormancy.rs
+  s_a3812cd013d54e::t_b81dd5c83cf61d 525-527,532,541,545-550,559-565,578-579
+  s_a3812cd013d54e::t_fb81de5385e307 551-558
+  s_a3812cd013d54e::t_d73576e61598b5 528-531,533-540,542-544,566-577
+  s_a3812cd013d54e::t_d9087d1b9f9c2c 523-524
+platform/coordinator/src/rpc/upgrade.rs
+  s_a3812cd013d54e::t_d73576e61598b5 51-67,132-133,484-489,565-571,1134-1137,1170-1174,1190-1193,1203-1215,1231-1235
+  s_a3812cd013d54e::t_f2375d0284cac5 121-131,134-206,518,655,724-788,856,941,1218,1535-1582,1755,1761,2143-2144,2146,2931-3074
+  s_a3812cd013d54e::t_665b7dbd16457d 14-15,68-73,418,482-483,490-492,517,1115,1133,1138-1140,1161,1167-1169,1175-1189,1194-1202,1216-1217,1293,2799
+  s_a3812cd013d54e::t_8b7022b8d7f98d 363-364,2145,3075
+platform/coordinator/src/storage/upgrade.rs
+  s_a3812cd013d54e::t_d73576e61598b5 388-399,401-416,418
+  s_a3812cd013d54e::t_f2375d0284cac5 170-172,400
+  s_a3812cd013d54e::t_665b7dbd16457d 62-64,82,122,136-138,331-333
+platform/coordinator/src/rpc/claims.rs
+  s_a3812cd013d54e::t_f6d4a39c7ad04a 610-613
+  s_a3812cd013d54e::t_133ef2ca6e690b 598-603,614-618
+platform/coordinator/src/storage/node_retirement.rs
+  s_a3812cd013d54e::t_d73576e61598b5 161-164
+  s_a3812cd013d54e::t_fb81de5385e307 50-53
+platform/coordinator/tests/storage/master_upgrade.rs
+  s_a3812cd013d54e::t_f2375d0284cac5 162-248
+platform/api/http/node-upgrades.md
+  s_a3812cd013d54e::t_f2375d0284cac5 58,295-309
+  s_a3812cd013d54e::t_d73576e61598b5 93-110,114-119
+  s_a3812cd013d54e::t_e2f6045d88fadd 19,62,111-113,310
+platform/coordinator/src/storage.rs
+  s_a3812cd013d54e::t_665b7dbd16457d 2110-2112
+  s_a3812cd013d54e::t_d73576e61598b5 939,1878-1881
+  s_a3812cd013d54e::t_ba07e10f215943 927,936-938,940-941,981
+platform/coordinator/tests/on_demand/source_session.rs
+  s_a3812cd013d54e::t_f6d4a39c7ad04a 42
+  s_a3812cd013d54e::t_39e6b19648be00 5-41,43-268
+docs/deployment/coordinator-autoscaling.md
+  s_a3812cd013d54e::t_3b4533ed2b5171 115-117,131-136
+platform/coordinator/src/rpc.rs
+  s_a3812cd013d54e::t_6740628f7d1c53 293,3167-3184,3188
+platform/coordinator/src/rpc/autoscaling.rs
+  s_a3812cd013d54e::t_2279be0675470a 9,34-68
+platform/coordinator/src/rpc/volumes.rs
+  s_a3812cd013d54e::t_571b4c2d58eec6 600
+platform/coordinator/src/storage/claims.rs
+  s_a3812cd013d54e::t_8ed087dac49047 134-137,330-332,497-500,507-563
+platform/coordinator/tests/on_demand.rs
+  s_a3812cd013d54e::t_8df92d28d81e74 85,108-110,384-392,427-430,722-726,731
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2e4960945e6cf6941edfa7bf5cede418444283dc",
+  "prompts": {},
+  "sessions": {
+    "s_a3812cd013d54e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a167bf-f21f-7162-b623-da7daeda4712",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}
