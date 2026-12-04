@@ -1,0 +1,28 @@
+platform/api/http/node-upgrades.md
+  s_a3812cd013d54e::t_5b6c11c2c21449 120-124
+platform/coordinator/src/storage/upgrade.rs
+  s_a3812cd013d54e::t_a47e8c40bf62a1 300-318,320-363,366-371,373-375,500-506
+  s_a3812cd013d54e::t_8b7bb7bd3d7eed 319,364-365,372
+platform/coordinator/tests/on_demand/source_session.rs
+  s_a3812cd013d54e::t_465367ddb4b9a9 450-454,458-469,479,484-487,495
+  s_a3812cd013d54e::t_b60cb0f51112b1 455-457,475-478,480-483,488-494
+platform/coordinator/src/rpc/upgrade.rs
+  s_a3812cd013d54e::t_a47e8c40bf62a1 701,703-704,711-712,716-717,1554-1555,1577-1582,1584
+  s_a3812cd013d54e::t_cfcc5a458299e0 702,705-710,1552-1553,1583
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "39c1bb7296b00df412e071479d2f70b070c59f19",
+  "prompts": {},
+  "sessions": {
+    "s_a3812cd013d54e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a167bf-f21f-7162-b623-da7daeda4712",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}
