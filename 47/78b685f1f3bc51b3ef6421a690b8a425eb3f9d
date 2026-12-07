@@ -1,0 +1,1095 @@
+recipes/adx-run/deploy/helm/templates/secrets.yaml
+  s_a3812cd013d54e::t_59e543185475a6 1-25
+recipes/adx-run/crates/core/src/parameters.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-71
+recipes/adx-run/crates/store/tests/notifications.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-58
+platform/sdk/environment/python/tests/unit/test_credentials.py
+  s_a3812cd013d54e::t_59e543185475a6 1-67
+afs/tests/config_contract.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-3,5,9-22,28,82,119,179,223,271,292,336,357,386,407,435,455,482,494,504,507-513,525-526,544,590,659-666,673,679-682,688,695-705,720-721,727,744-861,863-864,867-875,877-1009,1030-1031,1047,1050,1077-1079,1086,1089,1144-1148,1151-1153,1155-1158,1161-1162,1173,1177,1180,1197,1205,1216-1218,1258-1259,1261,1275,1286,1296-1297,1299,1301-1302,1306,1320,1325,1327,1333,1336,1341-1421,1434-1435,1447-1448,1466,1473-1493,1498,1514,1540-1547,1552-1555,1706,1717-1720,1725-1731,1735,1773,1776-1782,1795-1796,1809,1813-1819,1827-1895,1899,1912-1913,1920-1951,1963,1972,1983-1984,2005,2008-2014,2026-2034,2055,2085,2162,2182,2201,2218,2238,2291,2308,2314,2330,2356,2371,2382,2398,2432,2450,2497,2526,2563,2587,2606,2627,2642,2701,2726,2751,2842-2849,2863,2894,2946,2967,3008,3026,3102,3127,3186,3228-3544,3546,3548,3551-3680,3682-3690,3693,3696-3699,3703-3704,3706,3718-3783,3785-3794,3797,3800-3806,3815-3818,3820,3823,3851,3871-3877,3910-3916,3922,3970,4007,4052,4080,4087
+benchmark/environment-create/results/results-20261203.md
+  s_a3812cd013d54e::t_59e543185475a6 1-32
+build/cache/cargo_cache.py
+  s_a3812cd013d54e::t_59e543185475a6 9,15,64-65,108,128,131,134,139,142,158,161
+build/release/tests/test_build_script.py
+  s_a3812cd013d54e::t_59e543185475a6 5,32,55-59
+recipes/adx-run/crates/core/tests/affinity.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-50
+platform/coordinator/src/rpc/recovery.rs
+  s_a3812cd013d54e::t_59e543185475a6 406-430
+  s_a3812cd013d54e::t_1c5c70786a0ea3 405
+platform/coordinator/tests/rpc/network.rs
+  s_a3812cd013d54e::t_59e543185475a6 394
+recipes/adx-run/deploy/helm/templates/_runtime.tpl
+  s_a3812cd013d54e::t_59e543185475a6 1-39
+afs/src/node/rpc/data/tests.rs
+  s_a3812cd013d54e::t_59e543185475a6 352,728,904
+gateway/apiserver/tests/host_path_denylist.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-625
+platform/deployment/Cargo.toml
+  s_a3812cd013d54e::t_59e543185475a6 26
+recipes/adx-run/gateway/src/ssh.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-744
+benchmark/environment-create/cases/create_throughput.py
+  s_a3812cd013d54e::t_59e543185475a6 1-339
+gateway/src/ingress/extension.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-70
+build/release/build.sh
+  s_a3812cd013d54e::t_59e543185475a6 58,60-61
+build/e2e/afs/scripts/dfs/cow.py
+  s_a3812cd013d54e::t_59e543185475a6 18,20-32,55,76,111,124
+gateway/apiserver/src/main.rs
+  s_a3812cd013d54e::t_59e543185475a6 50,60,173-174
+recipes/adx-run/activator/Cargo.toml
+  s_a3812cd013d54e::t_59e543185475a6 1-34
+recipes/adx-run/crates/core/src/error.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-39
+recipes/adx-run/crates/core/src/lifecycle.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-79
+afs/crates/transport/native/hixl.cc
+  s_a3812cd013d54e::t_59e543185475a6 25,43,782-783,789,794-797,799-801,819-826,872-873,1167
+recipes/adx-run/crates/store/tests/alias.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-186
+deploy/helm/templates/node/_sandboxd.tpl
+  s_a3812cd013d54e::t_59e543185475a6 1-38
+recipes/adx-run/cli/tests/management.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-300
+platform/crates/discovery/src/lib.rs
+  s_a3812cd013d54e::t_59e543185475a6 13-87,186-188
+README.zh.md
+  s_a3812cd013d54e::t_59e543185475a6 9,55,210,228
+afs/src/node/rpc/data/owner_hixl/test_support.rs
+  s_a3812cd013d54e::t_59e543185475a6 156-160
+recipes/adx-run/crates/core/src/transport.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-102
+recipes/adx-run/api/Cargo.toml
+  s_a3812cd013d54e::t_59e543185475a6 1-30
+afs/src/node/rpc/peer/dfs_replica_plane.rs
+  s_a3812cd013d54e::t_59e543185475a6 740
+build/e2e/afs/README.md
+  s_a3812cd013d54e::t_59e543185475a6 93-94,122
+gateway/tests/environment_files.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-2,4-8,10-13,15-21,23-29
+platform/coordinator/tests/common/node_reporting.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-33
+platform/api/openapi/data-plane.yaml
+  s_a3812cd013d54e::t_59e543185475a6 92-93,136-137,163,183-184,2053-2064
+crates/transport/src/tls.rs
+  s_a3812cd013d54e::t_59e543185475a6 3,5-11,14-92,120-125,127-136,157,207-209,214,220,225-277,297-406
+docs/testing/afs.md
+  s_a3812cd013d54e::t_59e543185475a6 1281-1296,1306-1309,1321-1322,1394,1396,1404-1406
+  s_a3812cd013d54e::t_a35b28d295f797 1407
+platform/coordinator/tests/rpc.rs
+  s_a3812cd013d54e::t_59e543185475a6 735,758,830,881,935,1193,2416-2417,2422-2423,2463-2547,3348,3458,3890
+build/e2e/node.py
+  s_a3812cd013d54e::t_59e543185475a6 383
+recipes/adx-run/crates/core/tests/volumes.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-58
+afs/src/node/api/rest/hixl.rs
+  s_a3812cd013d54e::t_59e543185475a6 80,179-183,236-247,311,314,336-340,362
+recipes/adx-run/activator/tests/activation.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-1187
+recipes/adx-run/deploy/helm/Chart.yaml
+  s_a3812cd013d54e::t_59e543185475a6 1-6
+docs/development/platform-volume-design.md
+  s_a3812cd013d54e::t_59e543185475a6 38,40
+afs/src/node/assembly/mod.rs
+  s_a3812cd013d54e::t_59e543185475a6 86-87
+gateway/apiserver/tests/e2b_network.rs
+  s_a3812cd013d54e::t_59e543185475a6 40-43,59-62
+afs/src/meta.rs
+  s_a3812cd013d54e::t_59e543185475a6 10,21,32-35,56,76,81,85,98,177,181-183,240,355,378-385,415,417-425,427,431,606-610,624-628,801,803,807-810,825-848,850-855,858,862,865,871-875,878,881,884-885,887-891,894-900,905,910-914,917-919,924
+afs/tests/ownerfs_mkdir_contract.rs
+  s_a3812cd013d54e::t_59e543185475a6 18,51-72,188,289,407-409
+recipes/adx-run/gateway/src/ssh/terminal_tests.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-810
+platform/deployment/tests/config.rs
+  s_a3812cd013d54e::t_59e543185475a6 286,312,401-512,715-718,747-750,780-783,1249-1250,1343-1655
+recipes/adx-run/activator/tests/terminal_transport.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-95
+platform/adxlet/tests/pause_resume.rs
+  s_a3812cd013d54e::t_59e543185475a6 3824,3863
+afs/src/node/rpc/peer/owner_hixl/lane_sessions.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-439
+afs/tests/meta_contract.rs
+  s_a3812cd013d54e::t_59e543185475a6 365,911
+recipes/adx-run/deploy/helm/templates/activator.yaml
+  s_a3812cd013d54e::t_59e543185475a6 1-125
+docs/testing/2026-09-17-documentation-audit.md
+  s_a3812cd013d54e::t_59e543185475a6 17,61-62
+platform/coordinator/src/rpc/volumes.rs
+  s_a3812cd013d54e::t_59e543185475a6 586-591,646-651,685-690,714-719,774-779
+platform/coordinator/tests/on_demand.rs
+  s_a3812cd013d54e::t_59e543185475a6 5-6,898,1541,1546-1550,1637-1638,2325,2393,2396,2415-2721,2744-2745,2750-2752,2801,2964
+benchmark/environment-create/results/environment-create-performance-20261202.html
+  s_a3812cd013d54e::t_59e543185475a6 1-44
+platform/coordinator/src/lease.rs
+  s_a3812cd013d54e::t_59e543185475a6 122-124
+build/e2e/tests/test_pipeline_contracts.py
+  s_a3812cd013d54e::t_59e543185475a6 3,8,161-185,444-455
+docs/architecture/afs.md
+  s_a3812cd013d54e::t_59e543185475a6 474,478-481,501-507,514,522-525,527-534,537-540,1193-1194
+docs/testing/control-plane-implementation.md
+  s_a3812cd013d54e::t_59e543185475a6 49
+recipes/adx-run/crates/core/src/environment.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-351
+platform/coordinator/src/rpc.rs
+  s_a3812cd013d54e::t_59e543185475a6 20,599-602,895-900,957,2046,2049-2054,2066-2068,2110-2115,2206-2302,2930-2935,2985-2990
+recipes/adx-run/gateway/tests/agent_ingress_stack.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-198
+recipes/adx-run/crates/core/tests/prewarm.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-183
+platform/adxlet/src/node_reconciliation.rs
+  s_a3812cd013d54e::t_59e543185475a6 6-7,31-33,61-62,66-73,103,109-111,132-139,148,173,203,207-219,226-228,240-245,251-253,259,265
+platform/coordinator/tests/on_demand/source_session.rs
+  s_a3812cd013d54e::t_59e543185475a6 1111
+gateway/apiserver/tests/create_replay.rs
+  s_a3812cd013d54e::t_59e543185475a6 2615-2636,2638,2679,2686,2744,2820,2827,2870-2871,2873
+recipes/adx-run/AGENTS.md
+  s_a3812cd013d54e::t_59e543185475a6 1-11
+recipes/adx-run/api/src/discovery.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-137
+build/e2e/firecracker/storage_gc.py
+  s_a3812cd013d54e::t_59e543185475a6 23,25,28,32-37
+.buildkite/build-component.sh
+  s_a3812cd013d54e::t_59e543185475a6 52,54-55
+afs/src/meta/store/journal.rs
+  s_a3812cd013d54e::t_59e543185475a6 864,866,897-901,905-909
+platform/runtime/execd/src/runtime/httpserver.rs
+  s_a3812cd013d54e::t_59e543185475a6 26,29,71,81-87,1006,1107,1110-1115,1182-1207,1231-1286,1300-1304,1309-1310,1332-1334,1337-1338,1343,1350-1353,1378-1381,1399,1405-1410,1462,1477,1484,1498,1503,1513,1528-1529,1540-1562,1565-1568,1581,1590,1597-1600,1605,1608-1611,1707-1711,1721-1728,1910-1911,2174,2853-3089,3108-3143
+  s_a3812cd013d54e::t_0eadf3fb1db4ba 3144
+platform/adxlet/tests/sandboxd_main_reconciliation.rs
+  s_a3812cd013d54e::t_59e543185475a6 93-95,97,103-105
+afs/src/config/hixl.rs
+  s_a3812cd013d54e::t_59e543185475a6 8-9,18,34,37,41-52,65-70,73,93,116-117,131-135,145-147,189-282,311,327,333,335,348-352,356,392,408-413,416,423,446-451,453,464-465,488-495,515,523,544-550,552-553,565-567,569-570,575-581,584,620-624,685,761-771,773-785,787-788,790-845,851,853,855,860-861,888,901-912,915-926,932,936-937,955,957,979,982,985,999-1000,1006-1007,1010,1016,1018-1021,1030,1039-1052,1055-1064
+gateway/apiserver/src/clients/environment_watch_tests.rs
+  s_a3812cd013d54e::t_59e543185475a6 307,356,360
+build/config/examples/node.json
+  s_a3812cd013d54e::t_59e543185475a6 10
+docs/deployment/adx-inspect.md
+  s_a3812cd013d54e::t_59e543185475a6 5-13
+platform/coordinator/src/rpc/collection.rs
+  s_a3812cd013d54e::t_59e543185475a6 143
+recipes/adx-run/api/tests/affinity.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-270
+Cargo.toml
+  s_a3812cd013d54e::t_59e543185475a6 3
+gateway/apiserver/tests/delegated_auth.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-264
+afs/src/config/tls.rs
+  s_a3812cd013d54e::t_59e543185475a6 1,3,5-8,10-11,13-27,36-68,70,73-101,107-145,147-239,241-250,255-258,263-266,270,277,283,305
+afs/src/node/rpc/data/dfs_read_authz.rs
+  s_a3812cd013d54e::t_59e543185475a6 3-4
+afs/src/node/rpc/peer/owner_hixl/tests.rs
+  s_a3812cd013d54e::t_59e543185475a6 8,34-45,192-196,206,313-317,319-321,331-332,587-608,619,631-634,639-644,653-654,657-659,693-701,703-760,858-861,872-874,883-884,984-1009,1014-1079,1083,1096,1132,1156,1233,1246,1254,1395-1403,1624-1626,1630,1643-1644,1646,1648-1649,1655-1657,1670,1673-1682,1736,1746-1761,3408-3410,3439-3441,3480-3502,3510-3512,3519-3534,3536,3637-3640,3642,3647-3648,3655-3657
+platform/adxlet/tests/deletion_retention.rs
+  s_a3812cd013d54e::t_59e543185475a6 140,161
+build/config/examples/deployment-standalone-managed-redis.yaml
+  s_a3812cd013d54e::t_59e543185475a6 20,28,48,55,84,100,121,129,137
+Makefile
+  s_a3812cd013d54e::t_59e543185475a6 69
+recipes/adx-run/crates/store/src/memory.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-73
+platform/coordinator/tests/storage/lease.rs
+  s_a3812cd013d54e::t_59e543185475a6 14,76,82-83,85,125,183,224,266,304
+recipes/adx-run/activator/examples/discovery.json
+  s_a3812cd013d54e::t_59e543185475a6 1-27
+afs/src/node/rpc/peer/owner_hixl/tests/lane_writes.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-135
+build/config/examples/afs/node-plain.toml
+  s_a3812cd013d54e::t_59e543185475a6 1-14
+build/config/examples/afs/meta-plain.toml
+  s_a3812cd013d54e::t_59e543185475a6 1-11
+afs/src/meta/dfs/read_auth.rs
+  s_a3812cd013d54e::t_59e543185475a6 878-885,895
+  s_a3812cd013d54e::t_41edda1af5c39a 877
+platform/crates/core/tests/volumes.rs
+  s_a3812cd013d54e::t_59e543185475a6 207-259
+afs/crates/transport/src/hixl/group.rs
+  s_a3812cd013d54e::t_59e543185475a6 169-184
+build/config/examples/coordinator.json
+  s_a3812cd013d54e::t_59e543185475a6 12
+recipes/adx-run/build/ci/pipeline.yml
+  s_a3812cd013d54e::t_59e543185475a6 1-15
+deploy/helm/templates/dependencies/_workload.tpl
+  s_a3812cd013d54e::t_59e543185475a6 1-50
+recipes/adx-run/cli/src/http.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-184
+gateway/apiserver/tests/support/create_fixture.rs
+  s_a3812cd013d54e::t_59e543185475a6 121-126,212,316-319
+afs/crates/transport/src/grpc/test_tls.rs
+  s_a3812cd013d54e::t_59e543185475a6 2,22,42,71,91
+afs/src/node/rpc/peer/hixl.rs
+  s_a3812cd013d54e::t_59e543185475a6 14,51-52,54-55,59-63,75-76,78-79,82-90,92-99,103-122
+  s_a3812cd013d54e::t_eb54407d7497d4 123
+afs/crates/transport/src/grpc/authenticated.rs
+  s_a3812cd013d54e::t_59e543185475a6 3-8,10,12,29,36-37,43-72,75,81,88-99,102-108,110-156,162-168,182-188,196-197,217-222,226,284,288,484-497,504,522-622,627,656-665,692,720,730,734-736,738-754,757-761,787,801,818,824-897
+build/e2e/afs/nydus/README.md
+  s_a3812cd013d54e::t_59e543185475a6 11
+build/config/examples/node-jiuwenbox.json
+  s_a3812cd013d54e::t_59e543185475a6 10
+build/release/package_manifest.py
+  s_a3812cd013d54e::t_59e543185475a6 43,45
+build/config/examples/deployment.yaml
+  s_a3812cd013d54e::t_59e543185475a6 8,17,25,45,52,81,97,118,126,134
+build/release/component.py
+  s_a3812cd013d54e::t_59e543185475a6 7,11,15-25,43,181,195,211,247,360
+afs/tests/faults/phase-bad-replica-read.sh
+  s_a3812cd013d54e::t_59e543185475a6 10-12
+build/e2e/afs/nydus/node-c.toml
+  s_a3812cd013d54e::t_59e543185475a6 4-5,12-13
+afs/src/node/rpc/data/tests/holder_serve.rs
+  s_a3812cd013d54e::t_59e543185475a6 1063,1317-1322,1379-1380,1385,1643,1649-1661
+recipes/adx-run/deploy/helm/values.yaml
+  s_a3812cd013d54e::t_59e543185475a6 1-62
+recipes/README.md
+  s_a3812cd013d54e::t_59e543185475a6 1-15
+build/e2e/afs/nydus/node-b.toml
+  s_a3812cd013d54e::t_59e543185475a6 4-5,12-13
+build/e2e/prepare.py
+  s_a3812cd013d54e::t_59e543185475a6 3
+deploy/helm/templates/_helpers.tpl
+  s_a3812cd013d54e::t_59e543185475a6 1-157
+gateway/apiserver/src/host_path_lookup.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-229
+platform/crates/core/src/probes.rs
+  s_a3812cd013d54e::t_59e543185475a6 151
+afs/tests/ownerfs_peer_contract.rs
+  s_a3812cd013d54e::t_59e543185475a6 18,57-58,398,1989
+gateway/src/ingress/server/command_watch_tests.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-611
+recipes/adx-run/api/src/lib.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-7
+platform/coordinator/tests/storage/publication_catalog.rs
+  s_a3812cd013d54e::t_59e543185475a6 298-301,303-306,324-377
+  s_a3812cd013d54e::t_a01558cb6efcbb 378
+afs/tests/faults/phase-repair-third.sh
+  s_a3812cd013d54e::t_59e543185475a6 9-12
+docs/architecture/repository-layout.html
+  s_a3812cd013d54e::t_59e543185475a6 10-11,28-39,77,94-95,107-108
+recipes/adx-run/activator/src/cache_tests.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-64
+afs/src/bin/afs-meta.rs
+  s_a3812cd013d54e::t_59e543185475a6 12,19-20
+afs/tests/faults/ns_http.py
+  s_a3812cd013d54e::t_59e543185475a6 1-50
+docs/testing/node-lifecycle.md
+  s_a3812cd013d54e::t_59e543185475a6 27-32
+platform/coordinator/src/rpc/snapshots.rs
+  s_a3812cd013d54e::t_59e543185475a6 306-319,383-388,459-464,551-556
+README.md
+  s_a3812cd013d54e::t_59e543185475a6 9,57,251-252
+deploy/helm/templates/node/adx-node.yaml
+  s_a3812cd013d54e::t_59e543185475a6 1-148
+platform/api/openapi/README.md
+  s_a3812cd013d54e::t_59e543185475a6 12
+build/e2e/afs/ownerfs_acceptance.py
+  s_a3812cd013d54e::t_59e543185475a6 19,38-45,270-275,305-309,315,317,456,458,470,472,540,593,691-692,829,831,1001-1004
+recipes/adx-run/activator/src/lib.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-1090
+deploy/helm/templates/credentials/secrets.yaml
+  s_a3812cd013d54e::t_59e543185475a6 1-53
+gateway/apiserver/tests/readiness_drain.rs
+  s_a3812cd013d54e::t_59e543185475a6 1,3-4,41-44,67-70,158
+recipes/adx-run/crates/store/tests/state.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-258
+platform/adxlet/src/rpc.rs
+  s_a3812cd013d54e::t_59e543185475a6 83-94,187-191,212-216,254-258,284-288,307-311,365-369,383-387,457-461,513-517,548-552,571-574,584-587,623-627,663-667,706-710,784-787,797-798,852-856,891-895,940-944,973-976,987-992,1024,1037,1062-1066
+build/e2e/afs/acceptance/drivers/standard.py
+  s_a3812cd013d54e::t_59e543185475a6 502,505,507-508,527-529,531,538-540
+platform/deployment/src/inspect.rs
+  s_a3812cd013d54e::t_59e543185475a6 6-10,15-89,175-187
+platform/coordinator/src/routes.rs
+  s_a3812cd013d54e::t_59e543185475a6 563-567,614-618
+build.sh
+  s_a3812cd013d54e::t_59e543185475a6 21
+recipes/adx-run/crates/core/tests/contracts.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-188
+gateway/src/config.rs
+  s_a3812cd013d54e::t_59e543185475a6 15-22,170,247-251,587-590,623-624,626-629,944-958
+  s_a3812cd013d54e::t_c402aaa384d803 959-960
+platform/sdk/environment/python/adx_environment/_command_watch.py
+  s_a3812cd013d54e::t_59e543185475a6 206,214,221-224
+platform/api/http/runtime-data.md
+  s_a3812cd013d54e::t_59e543185475a6 30,38
+platform/coordinator/src/auth.rs
+  s_a3812cd013d54e::t_59e543185475a6 83,158-163,198-202,388-420
+  s_a3812cd013d54e::t_46202c1a30c010 421
+recipes/adx-run/activator/tests/initialization.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-266
+platform/coordinator/Cargo.toml
+  s_a3812cd013d54e::t_59e543185475a6 32
+platform/sdk/environment/python/adx_environment/_pty_transport.py
+  s_a3812cd013d54e::t_59e543185475a6 192
+recipes/adx-run/e2e/activator_fixture.py
+  s_a3812cd013d54e::t_59e543185475a6 1-172
+platform/runtime/execd/src/runtime/fs.rs
+  s_a3812cd013d54e::t_59e543185475a6 8,18-94,210,276-286,309-328,332,335-357,359,387-398,418-423,444-447,461,475,494-499,521-525,542-595
+  s_a3812cd013d54e::t_921ccdad038222 596
+platform/runtime/execd/Cargo.toml
+  s_a3812cd013d54e::t_59e543185475a6 35
+afs/tests/faults/phase-meta-restart-reader.sh
+  s_a3812cd013d54e::t_59e543185475a6 9,12-13,34,67
+build/config/examples/deployment-node.yaml
+  s_a3812cd013d54e::t_59e543185475a6 5,15,22,54
+recipes/adx-run/deploy/helm/examples/minimal/values.yaml
+  s_a3812cd013d54e::t_59e543185475a6 1-4
+recipes/adx-run/crates/store/src/aliases.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-595
+platform/coordinator/src/shard.rs
+  s_a3812cd013d54e::t_59e543185475a6 6,15-47,111,117-122,126-127,148-163
+afs/src/node/vfs/ownerfs/native_home_tests.rs
+  s_a3812cd013d54e::t_59e543185475a6 1352
+afs/src/meta/store/kv_log_tests.rs
+  s_a3812cd013d54e::t_59e543185475a6 7,71-78,84-90,554-675
+platform/runtime/execd/src/runtime/cmd.rs
+  s_a3812cd013d54e::t_59e543185475a6 820-821
+afs/src/node/rpc/data/owner_hixl/tests.rs
+  s_a3812cd013d54e::t_59e543185475a6 140-184,258-380,1848-1851,1855,1970-1971,1986-1992,2001-2002
+build/e2e/afs/scripts/dfs/crc32c_general.py
+  s_a3812cd013d54e::t_59e543185475a6 23,35-39,56,59-61,67,70,73-76,86-91,98-100,166,170,173-175,193-195,210-212,222,274
+recipes/adx-run/README.md
+  s_a3812cd013d54e::t_59e543185475a6 1-270
+afs/src/config.rs
+  s_a3812cd013d54e::t_59e543185475a6 12-15,37-40,43-45,97-105,348-349,420-422,425-427,434-435,715,719,878,883,964-975,985-991,1002,1011,1025-1032,1041,1057,1130,1134,1142,1252,1284,1319,1347,1353,1378,1400,1577-1578,1610,1672-1676,1787-1792,1812
+platform/coordinator/src/host_path_policy.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-383
+recipes/adx-run/activator/tests/snapshot_preparation.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-1547
+recipes/adx-run/gateway/src/lib.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-13
+recipes/adx-run/activator/tests/reconciliation.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-779
+deploy/helm/README.md
+  s_a3812cd013d54e::t_59e543185475a6 1-26
+build/e2e/afs/acceptance/drivers/target_identity.py
+  s_a3812cd013d54e::t_59e543185475a6 161
+recipes/adx-run/activator/src/server.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-334
+recipes/adx-run/crates/store/src/prewarm.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-101
+recipes/adx-run/gateway/src/agent_api_tests.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-1837
+recipes/adx-run/crates/store/Cargo.toml
+  s_a3812cd013d54e::t_59e543185475a6 1-28
+deploy/helm/values.schema.json
+  s_a3812cd013d54e::t_59e543185475a6 1-255
+platform/sdk/environment/python/tests/test_reverse_tunnel_credentials.py
+  s_a3812cd013d54e::t_59e543185475a6 1-77
+afs/src/meta/store/etcd_log.rs
+  s_a3812cd013d54e::t_59e543185475a6 16,46-92,114-115,120,128,131-151
+docs/deployment/afs.md
+  s_a3812cd013d54e::t_59e543185475a6 30,34,161-163,175-195,203-207,209-221,225-227,282-285,292,310,313,318-324,412,450,460-461,591,1049,1363-1364,1366,1414-1415,1432-1443,1455-1456,1460,1463,1477-1482,1485-1486,1488-1489,1494,1499-1500,1508-1511,1515-1526,1532-1534
+  s_a3812cd013d54e::t_09880773bbeafd 1535
+recipes/adx-run/crates/core/src/volumes.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-101
+afs/tests/meta_read_authz.rs
+  s_a3812cd013d54e::t_59e543185475a6 3,6-8,53,65-67,77-80,131-141,250-253,255,284-355,373-419,482
+platform/coordinator/src/rpc/scheduling_tests.rs
+  s_a3812cd013d54e::t_59e543185475a6 54
+docs/development/agent-alias-rollout-design.md
+  s_a3812cd013d54e::t_59e543185475a6 3,16,65,85,98,100,119,132,156,160
+recipes/adx-run/crates/store/tests/discovery.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-332
+gateway/apiserver/README.md
+  s_a3812cd013d54e::t_59e543185475a6 7,37,65,69,81
+recipes/adx-run/deploy/helm/README.md
+  s_a3812cd013d54e::t_59e543185475a6 1-21
+platform/coordinator/tests/rpc/volumes.rs
+  s_a3812cd013d54e::t_59e543185475a6 25,128-131,134,137-139,173,363,506
+platform/coordinator/src/storage/recovery.rs
+  s_a3812cd013d54e::t_59e543185475a6 170-179
+recipes/adx-run/activator/tests/volumes.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-308
+recipes/adx-run/crates/core/Cargo.toml
+  s_a3812cd013d54e::t_59e543185475a6 1-21
+gateway/apiserver/src/metrics.rs
+  s_a3812cd013d54e::t_59e543185475a6 41,206-210,230-231,283-285
+  s_a3812cd013d54e::t_e00a026c046f85 286
+platform/adxlet/src/jiuwenbox/mod.rs
+  s_a3812cd013d54e::t_59e543185475a6 1089
+recipes/adx-run/activator/src/environment_request.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-441
+gateway/src/ingress/pool.rs
+  s_a3812cd013d54e::t_59e543185475a6 304-313
+platform/adxlet/tests/reconciliation/recovery_phases.rs
+  s_a3812cd013d54e::t_59e543185475a6 149,165,369
+recipes/adx-run/api/tests/template_cache.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-70
+recipes/adx-run/e2e/activator.py
+  s_a3812cd013d54e::t_59e543185475a6 1-357
+recipes/adx-run/cli/README.md
+  s_a3812cd013d54e::t_59e543185475a6 1-97
+gateway/apiserver/src/contract.rs
+  s_a3812cd013d54e::t_59e543185475a6 365-487
+recipes/adx-run/activator/tests/readiness.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-196
+gateway/apiserver/src/lib.rs
+  s_a3812cd013d54e::t_59e543185475a6 13,23
+gateway/apiserver/src/environment_service.rs
+  s_a3812cd013d54e::t_59e543185475a6 72-73,92,160-165,169-171,247-263,653-654
+build/config/examples/ingress-control.json
+  s_a3812cd013d54e::t_59e543185475a6 8
+afs/src/node/data_plane/hixl/metrics.rs
+  s_a3812cd013d54e::t_59e543185475a6 31,49,65,108-114,190,213,236-237
+  s_a3812cd013d54e::t_eb1f0bae301d1b 238-239
+build/config/examples/apiserver.json
+  s_a3812cd013d54e::t_59e543185475a6 6
+gateway/src/ingress/command_watch_auth_tests.rs
+  s_a3812cd013d54e::t_59e543185475a6 3-7,77-109,123-128
+deploy/helm/templates/common/quota.yaml
+  s_a3812cd013d54e::t_59e543185475a6 1-10
+gateway/apiserver/src/ingress.rs
+  s_a3812cd013d54e::t_59e543185475a6 21-23,28
+gateway/tests/deployment_routes.rs
+  s_a3812cd013d54e::t_59e543185475a6 11-15,21-36,60
+platform/crates/core/src/redis_url.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-132
+recipes/adx-run/api/src/managed.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-370
+deploy/helm/templates/common/_config.tpl
+  s_a3812cd013d54e::t_59e543185475a6 1-49
+recipes/adx-run/activator/src/registration.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-344
+recipes/adx-run/deploy/helm/templates/run-ingress.yaml
+  s_a3812cd013d54e::t_59e543185475a6 1-140
+build/e2e/afs/scripts/dfs/three_node_core.py
+  s_a3812cd013d54e::t_59e543185475a6 25,48-52,71-74,76,88-89,104,130,165,169,177-184,241-243,282,299-303
+build/e2e/tests/test_arm_archive_transfer.py
+  s_a3812cd013d54e::t_59e543185475a6 1-42
+recipes/adx-run/activator/src/main.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-358
+recipes/adx-run/crates/core/src/cache.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-61
+build/e2e/afs/nydus/meta.toml
+  s_a3812cd013d54e::t_59e543185475a6 4-5,12-13
+platform/adxlet/src/controller.rs
+  s_a3812cd013d54e::t_59e543185475a6 94,336-345,951,989,995,1060-1061,1066,1078,1480,1501,1927,2058-2062,2071,2080-2084,2102-2115,2121-2123,2137-2146
+docs/deployment/standalone.md
+  s_a3812cd013d54e::t_59e543185475a6 87,102-103
+  s_a3812cd013d54e::t_9c679301a3af6d 104
+platform/sdk/environment/python/tests/unit/test_scheduling_failure.py
+  s_a3812cd013d54e::t_59e543185475a6 34,49
+afs/crates/transport/src/hixl.rs
+  s_a3812cd013d54e::t_59e543185475a6 630-642,647,651,656-658,671-685,700-701,1173-1181,1186,1189-1205,1358-1359,1581-1593
+  s_a3812cd013d54e::t_de6c0d61fd5e56 629
+crates/transport/tests/fixtures/server.key
+  s_a3812cd013d54e::t_59e543185475a6 1-28
+platform/coordinator/tests/storage.rs
+  s_a3812cd013d54e::t_59e543185475a6 1274-1283
+gateway/apiserver/src/errors.rs
+  s_a3812cd013d54e::t_59e543185475a6 16-17,42-48,189,204-219
+  s_a3812cd013d54e::t_6f18812528d1f6 220
+recipes/adx-run/crates/core/src/lib.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-528
+benchmark/environment-create/results/environment-create-performance-20261202.md
+  s_a3812cd013d54e::t_59e543185475a6 1-163
+platform/deployment/src/cli.rs
+  s_a3812cd013d54e::t_59e543185475a6 90-91
+gateway/src/ingress/mod.rs
+  s_a3812cd013d54e::t_59e543185475a6 7-8,26,29,37-39
+gateway/src/ingress/coordinator_routes.rs
+  s_a3812cd013d54e::t_59e543185475a6 417-418,452-453,455,763-802
+  s_a3812cd013d54e::t_4184b2396cbb13 803-804
+platform/sdk/environment/python/adx_environment/commands.py
+  s_a3812cd013d54e::t_59e543185475a6 144,152,154-162,666,669,681
+platform/adxlet/src/controller/monitor.rs
+  s_a3812cd013d54e::t_59e543185475a6 117,289-297
+platform/sdk/environment/python/tests/test_transport_direct.py
+  s_a3812cd013d54e::t_59e543185475a6 1800,1897
+recipes/adx-run/gateway/src/agent_response.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-160
+build/e2e/afs/nydus/prepare_tls.py
+  s_a3812cd013d54e::t_59e543185475a6 49-55,58-61,75,79
+recipes/adx-run/crates/core/tests/lifecycle.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-49
+afs/tests/faults/phase-s3-deleter.sh
+  s_a3812cd013d54e::t_59e543185475a6 19
+recipes/adx-run/build/release.sh
+  s_a3812cd013d54e::t_59e543185475a6 1-30
+afs/src/meta/store/local_log/format_version_tests.rs
+  s_a3812cd013d54e::t_59e543185475a6 202,208-212,216-219
+platform/api/proto/environment_types.proto
+  s_a3812cd013d54e::t_59e543185475a6 278,282-292
+recipes/adx-run/activator/tests/scheduling_retry.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-508
+build/release/tests/test_package.py
+  s_a3812cd013d54e::t_59e543185475a6 277-278
+afs/crates/transport/src/grpc/security.rs
+  s_a3812cd013d54e::t_59e543185475a6 1,6,8,20-21,32-33,38,41-51,55,57,60-116,121-123,125,127,132,138-145,156,158-163,167-168,175-180,184-185,201-207,210,217-220,231-253,264-278,297,303,305,310-384,387-390,405-406,409-412,421-475
+  s_a3812cd013d54e::t_dbaa7b3b3c2a0b 476
+recipes/adx-run/crates/core/src/prewarm.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-145
+afs/crates/transport/src/grpc.rs
+  s_a3812cd013d54e::t_59e543185475a6 12
+deploy/helm/templates/common/_runtime.tpl
+  s_a3812cd013d54e::t_59e543185475a6 1-42
+afs/tests/faults/phase-soft-reader-race.sh
+  s_a3812cd013d54e::t_59e543185475a6 14-15,18
+docs/deployment/adxctl.md
+  s_a3812cd013d54e::t_59e543185475a6 81,100,113,123-129,144,226
+afs/Cargo.toml
+  s_a3812cd013d54e::t_59e543185475a6 23
+recipes/adx-run/Makefile
+  s_a3812cd013d54e::t_59e543185475a6 1-32
+recipes/adx-run/Cargo.toml
+  s_a3812cd013d54e::t_59e543185475a6 1-27
+deploy/helm/Chart.yaml
+  s_a3812cd013d54e::t_59e543185475a6 1-6
+platform/api/proto/environment.proto
+  s_a3812cd013d54e::t_59e543185475a6 18-23,38,249-270,344-389
+recipes/adx-run/activator/tests/registration.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-99
+recipes/adx-run/deploy/helm/values.schema.json
+  s_a3812cd013d54e::t_59e543185475a6 1-152
+afs/crates/transport/native/hixl_numa.h
+  s_a3812cd013d54e::t_59e543185475a6 5,16-32
+  s_a3812cd013d54e::t_56d1fecee321ce 33
+recipes/adx-run/gateway/src/agent_api.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-387
+recipes/adx-run/activator/src/creation.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-273
+platform/adxlet/src/controller/events.rs
+  s_a3812cd013d54e::t_59e543185475a6 394
+deploy/helm/templates/node/public-egress.yaml
+  s_a3812cd013d54e::t_59e543185475a6 1-23
+platform/coordinator/src/storage/resume.rs
+  s_a3812cd013d54e::t_59e543185475a6 13-35,37,40-59
+platform/adxlet/tests/common/authority.rs
+  s_a3812cd013d54e::t_59e543185475a6 22-23,28-30,33,35,68-76,82,95-99,103,110,127-151,220,238-240,276-278,281-319,328-347,349,355-357,363
+recipes/adx-run/crates/store/src/notifications.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-121
+platform/sdk/environment/python/adx_environment/_transport.py
+  s_a3812cd013d54e::t_59e543185475a6 14,83-92,157-163,166-168,321,1023-1024,1227,1294,1385-1386,1388-1389,1395-1414,1416,1424-1426,1429,1431-1432,1434,1438-1441,1443,1445-1449,1462,1472-1475,1479-1482,1528-1529,1536,1543-1546,1550-1553,1582,1633,1696,1831,1874,1882-1884,1910
+afs/src/node/rpc/peer/owner_hixl.rs
+  s_a3812cd013d54e::t_59e543185475a6 6-7,13-14,18,22,25-26,61,86,95-102,177,182,279-282,287-289,309,335-336,344-345,354,371-386,388-389,398,436-438,442-444,447,457,464,467-471,476-477,481-487,519,521,531-537,542,555,587,630,735-737,743,757-770,773-776,779,784-788,793,800-801,848-849,856-870,877-917,924,926,933,937,953-960,968,970-972,975,977-983,989-991,997-999,1003-1030,1033-1035,1084-1087,1090,1096,1136-1137,1150,1161-1170,1196-1202,1394,1397-1398,1408,1413,1422,1447-1449,1456,1458-1463
+afs/src/node/assembly/common.rs
+  s_a3812cd013d54e::t_59e543185475a6 15,93,111
+recipes/adx-run/crates/core/tests/mounts.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-109
+platform/coordinator/tests/volumes.rs
+  s_a3812cd013d54e::t_59e543185475a6 22
+recipes/adx-run/deploy/helm/templates/_helpers.tpl
+  s_a3812cd013d54e::t_59e543185475a6 1-111
+docs/deployment/no-tls.md
+  s_a3812cd013d54e::t_59e543185475a6 62,64-66
+afs/tests/faults/phase-reader-lease-lapse.sh
+  s_a3812cd013d54e::t_59e543185475a6 4,11,18,43-66,82-87,113-118
+recipes/adx-run/activator/tests/environment_request.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-356
+afs/src/node/shutdown_order_tests.rs
+  s_a3812cd013d54e::t_59e543185475a6 13,143-145,147,149,153,183,190,245-246,275-279,300,385-397,399,403,406,409-410,415,436-439,446
+platform/sdk/environment/python/tests/unit/test_command_watch.py
+  s_a3812cd013d54e::t_59e543185475a6 2-3,5,8-10,12-13,28-30,171-253
+recipes/adx-run/activator/README.md
+  s_a3812cd013d54e::t_59e543185475a6 1-231
+platform/adxlet/src/controller/submission.rs
+  s_a3812cd013d54e::t_59e543185475a6 153-157,169,278,280,362,388,393
+recipes/adx-run/api/tests/managed.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-99
+platform/runtime/execd/src/runtime/upload_part.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-213
+deploy/helm/templates/gateway/ingress.yaml
+  s_a3812cd013d54e::t_59e543185475a6 1-161
+afs/tests/README.md
+  s_a3812cd013d54e::t_59e543185475a6 78-79,366
+platform/sdk/environment/python/tests/unit/test_file_download_budget.py
+  s_a3812cd013d54e::t_59e543185475a6 103-120
+platform/sdk/environment/python/adx_environment/types.py
+  s_a3812cd013d54e::t_59e543185475a6 150,172,201-202,218
+recipes/adx-run/api/src/request.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-64
+recipes/adx-run/api/tests/remote_deadline.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-192
+build/release/tests/test_components.py
+  s_a3812cd013d54e::t_59e543185475a6 27,34
+afs/tests/faults/phase-local-commit-reader.sh
+  s_a3812cd013d54e::t_59e543185475a6 13,15-16,32-34
+build/e2e/afs/acceptance/test_ownerfs_runner_lifecycle.py
+  s_a3812cd013d54e::t_59e543185475a6 29,51-61,76,202-203
+afs/src/node/api/workspace/tests.rs
+  s_a3812cd013d54e::t_59e543185475a6 32-38,298-302,325,358,1346,1349,1384-1386
+platform/crates/discovery/Cargo.toml
+  s_a3812cd013d54e::t_59e543185475a6 15
+recipes/adx-run/gateway/src/agent_access.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-257
+build/config/examples/afs/prepare-local-tls.sh
+  s_a3812cd013d54e::t_59e543185475a6 2-4,13-14,19,66-68,161
+recipes/adx-run/activator/tests/scheduling_transport.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-149
+platform/coordinator/tests/rpc/local_first.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-2,91,118-219,477,515,780,934,948,954,962,1336-1347,1775-1782,2220,2654,3155,3323
+afs/src/meta/store/log_contract_tests.rs
+  s_a3812cd013d54e::t_59e543185475a6 161-179,253,275
+platform/coordinator/src/rpc/snapshot_preparation.rs
+  s_a3812cd013d54e::t_59e543185475a6 227-232,1390
+gateway/apiserver/src/snapshot_preparation.rs
+  s_a3812cd013d54e::t_59e543185475a6 5-6,10-40,45,61,165,168-180,184
+platform/coordinator/tests/constraints.rs
+  s_a3812cd013d54e::t_59e543185475a6 104-111,122,161,168-237
+  s_a3812cd013d54e::t_4c96c7454fe518 238
+.gitignore
+  s_a3812cd013d54e::t_59e543185475a6 36,47-48
+recipes/adx-run/gateway/src/extension.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-229
+recipes/adx-run/activator/src/image_resolution.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-286
+platform/sdk/environment/python/adx_environment/_http_pool.py
+  s_a3812cd013d54e::t_59e543185475a6 218-219,222,224
+afs/tests/hixl_shutdown.rs
+  s_a3812cd013d54e::t_59e543185475a6 8,43-46,55-56,70-71,120-137,166,172-180,185-188,190-191,193-194,197-201,203
+deploy/helm/templates/dependencies/redis.yaml
+  s_a3812cd013d54e::t_59e543185475a6 1-82
+recipes/adx-run/activator/src/config.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-63
+deploy/helm/templates/storage/sfs.yaml
+  s_a3812cd013d54e::t_59e543185475a6 1-41
+platform/adxlet/tests/registration_isolation.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-227
+deploy/helm/examples/minimal/values.yaml
+  s_a3812cd013d54e::t_59e543185475a6 1-10
+recipes/adx-run/crates/store/src/redis_store.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-352
+afs/src/meta/rpc/dfs.rs
+  s_a3812cd013d54e::t_59e543185475a6 225
+recipes/adx-run/deploy/helm/tests/test_charts.py
+  s_a3812cd013d54e::t_59e543185475a6 1-233
+recipes/adx-run/crates/core/src/target.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-184
+recipes/adx-run/activator/src/reconciliation.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-429
+platform/sdk/environment/python/README.md
+  s_a3812cd013d54e::t_59e543185475a6 59,657-661,1008-1017,1155-1162
+afs/tests/faults/phase-lapsed-lease-reader.sh
+  s_a3812cd013d54e::t_59e543185475a6 12,15-16,41-43
+deploy/helm/templates/control/coordinator.yaml
+  s_a3812cd013d54e::t_59e543185475a6 1-121
+platform/coordinator/src/rpc/host_path_policy.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-25
+afs/src/meta/dfs/read_recovery_tests.rs
+  s_a3812cd013d54e::t_59e543185475a6 2399-2409,2416-2424,2427-2441
+afs/src/config/meta.rs
+  s_a3812cd013d54e::t_59e543185475a6 4,31,38,67-69,169-180,231-250
+  s_a3812cd013d54e::t_2bef5fb2f2a5da 251
+afs/src/node/rpc/peer/tests.rs
+  s_a3812cd013d54e::t_59e543185475a6 1617,2286
+afs/src/meta/store/kv_log.rs
+  s_a3812cd013d54e::t_59e543185475a6 384,387-388
+afs/crates/transport/native/hixl_fabric.h
+  s_a3812cd013d54e::t_59e543185475a6 24
+gateway/README.md
+  s_a3812cd013d54e::t_59e543185475a6 15,22,24,467,471,476-481,493,495,497
+crates/transport/tests/fixtures/ca.crt
+  s_a3812cd013d54e::t_59e543185475a6 1-19
+platform/adxlet/tests/lifecycle.rs
+  s_a3812cd013d54e::t_59e543185475a6 1634,1921-2050
+crates/transport/tests/fixtures/server.crt
+  s_a3812cd013d54e::t_59e543185475a6 1-20
+build/config/examples/afs/meta.toml
+  s_a3812cd013d54e::t_59e543185475a6 1-3,5,7,9-13,15,43-44,46-47
+afs/tests/fixtures/multivm.py
+  s_a3812cd013d54e::t_59e543185475a6 235-237,595,597,599,601-602,609,612,712,718-721
+afs/src/meta/rpc.rs
+  s_a3812cd013d54e::t_59e543185475a6 87-100,102-104,850,854-861
+gateway/apiserver/src/config.rs
+  s_a3812cd013d54e::t_59e543185475a6 119-120
+build/e2e/afs/acceptance/test_target_identity.py
+  s_a3812cd013d54e::t_59e543185475a6 180,184,241,245-246
+platform/adxlet/src/controller/observation.rs
+  s_a3812cd013d54e::t_59e543185475a6 20,47-49
+platform/coordinator/src/rpc/volume_preparation_tests.rs
+  s_a3812cd013d54e::t_59e543185475a6 22
+recipes/adx-run/gateway/tests/agent_creation_contract.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-168
+platform/adxlet/src/local.rs
+  s_a3812cd013d54e::t_59e543185475a6 21
+recipes/adx-run/crates/store/src/state.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-618
+build/config/examples/deployment-coordinator.yaml
+  s_a3812cd013d54e::t_59e543185475a6 5,14,37
+platform/coordinator/tests/storage/publication_regressions.rs
+  s_a3812cd013d54e::t_59e543185475a6 87-92
+recipes/adx-run/api/tests/deadline.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-95
+gateway/apiserver/src/clients.rs
+  s_a3812cd013d54e::t_59e543185475a6 7,61-64,123,193-203,284-302,1309,1366
+docs/testing/observability-capacity.md
+  s_a3812cd013d54e::t_59e543185475a6 13,16
+recipes/adx-run/activator/tests/transport.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-847
+platform/adxlet/src/sandboxd.rs
+  s_a3812cd013d54e::t_59e543185475a6 692,710,1610,1795-1810,1813,1815-1816
+recipes/adx-run/activator/examples/local.json
+  s_a3812cd013d54e::t_59e543185475a6 1-21
+recipes/adx-run/api/src/activator.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-543
+benchmark/environment-create/README.md
+  s_a3812cd013d54e::t_59e543185475a6 1-48
+gateway/apiserver/tests/reload.rs
+  s_a3812cd013d54e::t_59e543185475a6 45-48,86-89
+afs/src/node/rpc/peer/owner_hixl/tests/cleanup_ticket.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-299
+deploy/helm/templates/gateway/_runtime.tpl
+  s_a3812cd013d54e::t_59e543185475a6 1-19
+recipes/adx-run/cli/tests/http.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-355
+build/ci/rpc_certificates.py
+  s_a3812cd013d54e::t_59e543185475a6 4,12-22,37-45,68-69,73,112
+afs/src/node/data_plane/hixl.rs
+  s_a3812cd013d54e::t_59e543185475a6 64,86-89,229,231,281,292
+afs/src/node/vfs/ownerfs.rs
+  s_a3812cd013d54e::t_59e543185475a6 13306
+platform/crates/core/src/observation.rs
+  s_a3812cd013d54e::t_59e543185475a6 23
+platform/coordinator/tests/storage/checkpoint_cleanup.rs
+  s_a3812cd013d54e::t_59e543185475a6 194-260
+  s_a3812cd013d54e::t_0db67d9c4a2647 192-193
+afs/src/node/rpc/meta/registration_connect_tests.rs
+  s_a3812cd013d54e::t_59e543185475a6 45,48,52
+deploy/helm/.helmignore
+  s_a3812cd013d54e::t_59e543185475a6 1-4
+deploy/helm/templates/control/apiserver.yaml
+  s_a3812cd013d54e::t_59e543185475a6 1-123
+platform/adxlet/tests/sandboxd_rpc.rs
+  s_a3812cd013d54e::t_59e543185475a6 40,68,232,236-242,1752-1759,1762,1781
+platform/adxlet/src/controller/run_timer.rs
+  s_a3812cd013d54e::t_59e543185475a6 189
+afs/tests/faults/phase-meta-backend.sh
+  s_a3812cd013d54e::t_59e543185475a6 22,101
+build/e2e/afs/scripts/ownerfs/test_bind_two_node_localfile.py
+  s_a3812cd013d54e::t_59e543185475a6 71,103-169
+  s_a3812cd013d54e::t_489c907400161b 170
+afs/src/node/rpc/peer/owner_hixl/tests/four_lane_wires.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-267
+benchmark/environment-create/cases/test_create_throughput.py
+  s_a3812cd013d54e::t_59e543185475a6 1-119
+gateway/apiserver/docs/environment-lifecycle-api.md
+  s_a3812cd013d54e::t_59e543185475a6 552
+platform/sdk/environment/python/pyproject.toml
+  s_a3812cd013d54e::t_59e543185475a6 7
+recipes/adx-run/activator/src/transport.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-767
+afs/tests/faults/phase-unlinked-reopen.sh
+  s_a3812cd013d54e::t_59e543185475a6 10-11,14
+gateway/src/ingress/server.rs
+  s_a3812cd013d54e::t_59e543185475a6 45,374,447,481,483,485,558-565,596,628,641,731,743,764,800,820,879,883,889,1348,1524-1552,1554,1556,1569-1572,1574,1576-1577,1610-1613,1727-1728,1823,1925,1950,1977,2041-2046,2049,2052,2066-2079,2115-2116,2120,2131,2134-2170,2172-2180,2182-2191,2312,2315-2322,2331,2333-2335,2337-2345,2347-2348,2445-2446,2448,2793,2879,2884-2917,2946,2956,2961-2976,2978-2983,2991,2995-3050,3199-3260,3263-3268,3495,3518-3523,3581,3590,3595,3624,3746,3793,4626,4637-4639,4646-4648,4686,5169-5186,5188-5200
+.buildkite/README.md
+  s_a3812cd013d54e::t_59e543185475a6 118-123,159-162,252-263,281,305,312
+recipes/adx-run/activator/src/snapshot_preparation.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-498
+platform/adxlet/build.rs
+  s_a3812cd013d54e::t_59e543185475a6 6-7
+afs/tests/suites/dfs/test_faults.py
+  s_a3812cd013d54e::t_59e543185475a6 5,9-10
+recipes/adx-run/activator/tests/cache.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-446
+.buildkite/arm-archive-transfer.sh
+  s_a3812cd013d54e::t_59e543185475a6 1-21
+recipes/adx-run/api/tests/alias.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-381
+recipes/adx-run/gateway/Cargo.toml
+  s_a3812cd013d54e::t_59e543185475a6 1-58
+build/e2e/afs/scripts/ownerfs/bind-two-node-localfile.py
+  s_a3812cd013d54e::t_59e543185475a6 23-26,40-168,202,247-257,266,318-322,345,364,400,407-408,413,425-426,432-433,437,449-450,486-489,492,506-507,518-520,790,813-816
+afs/src/meta/rpc/node.rs
+  s_a3812cd013d54e::t_59e543185475a6 10-20,23
+platform/coordinator/src/rpc/environment_control.rs
+  s_a3812cd013d54e::t_59e543185475a6 123-128,159-164,250-255
+build/e2e/afs/scripts/dfs/test_three_node_core.py
+  s_a3812cd013d54e::t_59e543185475a6 20,30-31,36-43
+platform/coordinator/src/storage/observability/tests.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-51
+afs/crates/transport/src/hixl/tests.rs
+  s_a3812cd013d54e::t_59e543185475a6 78,261-272,301-325,348-349,1360-1391
+  s_a3812cd013d54e::t_75786968cda785 1392-1393
+platform/api/http/error-contract.md
+  s_a3812cd013d54e::t_59e543185475a6 59,86,127-128,137,187-190,223,230-253,291-319
+  s_a3812cd013d54e::t_b58e13e290c55c 320
+recipes/adx-run/crates/core/tests/alias.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-88
+recipes/adx-run/gateway/src/agent_service.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-235
+build/config/examples/afs/node.toml
+  s_a3812cd013d54e::t_59e543185475a6 1-3,5-6,8-11,118,120-121,172-175,189-197,229-241,243-247
+afs/src/node/rpc/data/owner_hixl/write.rs
+  s_a3812cd013d54e::t_59e543185475a6 183,263,370-372
+afs/tests/faults/phase-pinned-reader.sh
+  s_a3812cd013d54e::t_59e543185475a6 8,10-11,20
+gateway/apiserver/src/e2b/http.rs
+  s_a3812cd013d54e::t_59e543185475a6 147,156,161,173-177,187-191,196-202,536-540,542-550,556-561,567-575,591-599,605-614,616-617
+platform/coordinator/tests/storage/observability.rs
+  s_a3812cd013d54e::t_59e543185475a6 115-152,382-385,485,493-496,620,706-710,856-859
+  s_a3812cd013d54e::t_c87bfd025405b9 113-114
+platform/runtime/execd/src/runtime/mod.rs
+  s_a3812cd013d54e::t_59e543185475a6 43
+afs/src/node/rpc/peer/owner_hixl/tests/lane_isolation.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-896
+build/e2e/afs/nydus/node-a.toml
+  s_a3812cd013d54e::t_59e543185475a6 4-5,12-13
+recipes/adx-run/crates/store/tests/reconnect.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-52
+recipes/adx-run/crates/core/src/alias.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-85
+recipes/adx-run/crates/core/src/discovery.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-82
+gateway/apiserver/tests/host_path_lookup.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-463
+afs/src/node/vfs/dfs/tests/write_pipeline_ops.rs
+  s_a3812cd013d54e::t_59e543185475a6 579-590,592-593,1056-1069
+afs/tests/faults/harness.sh
+  s_a3812cd013d54e::t_59e543185475a6 3,13-14,18,22-40,56-60,63-64,66-70,74-92,97-102,104,114-116,128,130,132-133,155,168,172,175,178-179,182,185,197,199,201-202,207,209-210,213,215,217-218,224,229-279,281,286
+build/e2e/publish.py
+  s_a3812cd013d54e::t_59e543185475a6 3,91,96-99
+build/e2e/afs/acceptance/test_ownerfs_meta_storage.py
+  s_a3812cd013d54e::t_59e543185475a6 24
+recipes/adx-run/gateway/src/bin/run_ingress.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-56
+platform/coordinator/src/storage/checkpoint_cleanup.rs
+  s_a3812cd013d54e::t_59e543185475a6 55-61
+platform/coordinator/src/storage.rs
+  s_a3812cd013d54e::t_59e543185475a6 41,364-373,380-387,408-424,677-685,797-800,921-932,1024-1025,1027,1037-1044,2595-2604,2607-2613,2663,2669-2670
+platform/adxlet/tests/resource_reporting.rs
+  s_a3812cd013d54e::t_59e543185475a6 272
+gateway/src/ingress/service.rs
+  s_a3812cd013d54e::t_59e543185475a6 4,9,19-25,35,41,44-45,48,50,56,91,129-131,143,147-159,194,201-202,380
+recipes/adx-run/api/tests/activator.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-308
+platform/adxlet/src/journal.rs
+  s_a3812cd013d54e::t_59e543185475a6 28-35
+.buildkite/component-tests.sh
+  s_a3812cd013d54e::t_59e543185475a6 16,29-32,34-35,41-46
+recipes/adx-run/cli/Cargo.toml
+  s_a3812cd013d54e::t_59e543185475a6 1-29
+.buildkite/run-arm-linux.sh
+  s_a3812cd013d54e::t_59e543185475a6 26-27
+platform/crates/core/src/lib.rs
+  s_a3812cd013d54e::t_59e543185475a6 17,113-198,465-479,486,490,569-673
+afs/crates/transport/tests/hixl_native_bridge.rs
+  s_a3812cd013d54e::t_59e543185475a6 83-86,143-146,155-210
+afs/crates/transport/tests/native/hixl_bridge_test.cc
+  s_a3812cd013d54e::t_59e543185475a6 36-37,91-102,128-146,226-229,251,329,343,374,480-497,538-539,542-554,726-727,730-733,822-843,877-952,1262-1264
+recipes/adx-run/crates/store/tests/atomic.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-233
+afs/README.md
+  s_a3812cd013d54e::t_59e543185475a6 10-18,62,101,110-112,123,309-319
+recipes/adx-run/deploy/helm/templates/_config.tpl
+  s_a3812cd013d54e::t_59e543185475a6 1-34
+recipes/adx-run/crates/core/tests/binding_switch.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-58
+platform/adxlet/src/node_reconciliation/reporting.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-375
+build/release/tests/test_afs_examples.py
+  s_a3812cd013d54e::t_59e543185475a6 6,13-14,18,20-22,28,30-37,44-52,54-65,67-70
+docs/architecture/repository-layout.md
+  s_a3812cd013d54e::t_59e543185475a6 11,14,16,45-56,94,111-112,152,154
+recipes/adx-run/deploy/helm/.helmignore
+  s_a3812cd013d54e::t_59e543185475a6 1-3
+recipes/adx-run/cli/src/main.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-56
+recipes/adx-run/crates/store/tests/publication.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-309
+platform/api/http/volumes.md
+  s_a3812cd013d54e::t_59e543185475a6 40-44,55
+platform/api/http/environment-create.md
+  s_a3812cd013d54e::t_59e543185475a6 137-170,215,217-219
+crates/transport/tests/fixtures/other.key
+  s_a3812cd013d54e::t_59e543185475a6 1-28
+deploy/helm/templates/node/_runtime.tpl
+  s_a3812cd013d54e::t_59e543185475a6 1-21
+platform/adxlet/src/controller/lifecycle.rs
+  s_a3812cd013d54e::t_59e543185475a6 208
+recipes/adx-run/crates/core/src/mounts.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-240
+platform/coordinator/src/storage/volumes.rs
+  s_a3812cd013d54e::t_59e543185475a6 740-756,760,765,772,778,792-812,881-882,884-885,901-907
+  s_a3812cd013d54e::t_fabc31541b69ed 908
+afs/tests/faults/freeze_proxy.py
+  s_a3812cd013d54e::t_59e543185475a6 6-9,24-31,33,35-44
+recipes/adx-run/build/ci/check.sh
+  s_a3812cd013d54e::t_59e543185475a6 1-6
+docs/testing/sandbox-observability.md
+  s_a3812cd013d54e::t_59e543185475a6 48,54,112
+recipes/adx-run/cli/src/ssh.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-195
+build/e2e/firecracker/filesystem_fixture.py
+  s_a3812cd013d54e::t_59e543185475a6 107-112,199-205
+build/e2e/configure.py
+  s_a3812cd013d54e::t_59e543185475a6 347,376-378,385,469
+build/cache/tests/test_cargo_cache.py
+  s_a3812cd013d54e::t_59e543185475a6 72-73
+afs/src/node/assembly/grpc.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-2,88-97,111,118-123,146,177,193
+platform/sdk/environment/python/tests/unit/test_sdk_contract.py
+  s_a3812cd013d54e::t_59e543185475a6 23,483-510
+  s_a3812cd013d54e::t_4594c8f81969e4 511
+recipes/adx-run/crates/store/README.md
+  s_a3812cd013d54e::t_59e543185475a6 1-55
+platform/crates/core/src/volumes.rs
+  s_a3812cd013d54e::t_59e543185475a6 75-78,99-101,109,113-133
+recipes/adx-run/crates/core/src/network.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-115
+afs/tests/faults/r84_upload_failure.py
+  s_a3812cd013d54e::t_59e543185475a6 111-117,173-174
+recipes/adx-run/crates/store/src/discovery.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-218
+.buildkite/publish-arm-package.sh
+  s_a3812cd013d54e::t_59e543185475a6 26,29-30
+afs/src/node/rpc/peer/owner_hixl/batch.rs
+  s_a3812cd013d54e::t_59e543185475a6 554,596
+recipes/adx-run/crates/core/tests/target.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-91
+recipes/adx-run/crates/store/src/lib.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-244
+deploy/helm/values.yaml
+  s_a3812cd013d54e::t_59e543185475a6 1-131
+build/config/examples/deployment-ingress-api.yaml
+  s_a3812cd013d54e::t_59e543185475a6 5,19,40,48,56
+platform/deployment/src/config.rs
+  s_a3812cd013d54e::t_59e543185475a6 160-193,209-216,310-317,484,492-538,547-612,635,639-652,864,889-901,1072-1083
+afs/src/node/vfs/ownerfs/root.rs
+  s_a3812cd013d54e::t_59e543185475a6 1352-1357,1366,7096-7104
+recipes/adx-run/crates/core/src/limits.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-13
+deploy/helm/templates/node/control-egress.yaml
+  s_a3812cd013d54e::t_59e543185475a6 1-35
+platform/coordinator/tests/storage/standby.rs
+  s_a3812cd013d54e::t_59e543185475a6 10,38,60
+afs/tests/write_queue_contract.rs
+  s_a3812cd013d54e::t_59e543185475a6 12-16
+deploy/helm/templates/control/_runtime.tpl
+  s_a3812cd013d54e::t_59e543185475a6 1-26
+platform/adxlet/tests/lifecycle_events.rs
+  s_a3812cd013d54e::t_59e543185475a6 103
+platform/coordinator/tests/on_demand/stream_continuity.rs
+  s_a3812cd013d54e::t_59e543185475a6 108-110,114-117
+afs/src/node/rpc/data/owner_hixl.rs
+  s_a3812cd013d54e::t_59e543185475a6 8-9,46,48,270,322-342,354,378-385,458-459,606-623,663-666,678-689,697,718-719,812,818-819,830,840,858,939-943,960,962,1057,1063,1079,1091,1129-1133,1154,1264,1266,1403,1458,1477,1486,1500,1504,1516-1517,1537-1543,1555-1568,1572,1583-1614,1850-1851,1867,1873-1898,1972-1976,1984-1985,2105,2113-2117,2120-2127,2129-2130,2137,2139-2140,2143-2152,2155-2184
+recipes/adx-run/crates/store/src/snapshot_preparation.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-187
+build/config/examples/afs/node-a3-fabricmem-read.toml
+  s_a3812cd013d54e::t_59e543185475a6 1-35
+afs/src/node/assembly/ownerfs.rs
+  s_a3812cd013d54e::t_59e543185475a6 335,345,359
+afs/src/node/rpc/meta/ping_tls_tests.rs
+  s_a3812cd013d54e::t_59e543185475a6 14
+deploy/helm/tests/test_charts.py
+  s_a3812cd013d54e::t_59e543185475a6 1-335
+gateway/apiserver/src/host_path_policy.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-236
+platform/crates/protocol/src/auth.rs
+  s_a3812cd013d54e::t_59e543185475a6 23-41,119-140
+afs/src/node/assembly/hixl.rs
+  s_a3812cd013d54e::t_59e543185475a6 35
+gateway/examples/environment-files.json
+  s_a3812cd013d54e::t_59e543185475a6 3
+recipes/adx-run/e2e/tests/test_activator_driver.py
+  s_a3812cd013d54e::t_59e543185475a6 1-193
+build/ci/run.py
+  s_a3812cd013d54e::t_59e543185475a6 3,8,34,106-108,188,212,233-236,255,293
+platform/crates/protocol/src/lib.rs
+  s_a3812cd013d54e::t_59e543185475a6 475,566-576,788,792,801-806,812,823,827,834,839-883
+deploy/helm/files/node/runsc-base-spec.json
+  s_a3812cd013d54e::t_59e543185475a6 1-102
+build/images/Dockerfile.ci
+  s_a3812cd013d54e::t_59e543185475a6 93
+platform/coordinator/src/storage/observability.rs
+  s_a3812cd013d54e::t_59e543185475a6 7-9,45-46,50-86
+afs/tests/runner_tests/test_bench_variants.py
+  s_a3812cd013d54e::t_59e543185475a6 181-198
+gateway/apiserver/tests/contract.rs
+  s_a3812cd013d54e::t_59e543185475a6 1,872-996
+afs/src/node/rpc/peer/owner_hixl/write.rs
+  s_a3812cd013d54e::t_59e543185475a6 4-6,28,53,88,235,244,285-288,290-292,296-297,306-326,328-329,338-341,346-347,362-366,370,374-376,378,392,415,427,431-433,436-437,448-453,455,493,504,538-540,563-564,575-580,589-591,595,602-632,656,684-685,691-693,701-702,704-705,713-714,721-723,725-726,728-739,745,761,770-773,781-782,790,792-799,801,814,829,842-859,867-869,881-889,1120-1259
+  s_a3812cd013d54e::t_5c4ebefcb638fd 1260
+platform/adxlet/src/lib.rs
+  s_a3812cd013d54e::t_59e543185475a6 593,643,922-923,925-931,1117
+afs/crates/transport/native/hixl_numa.cc
+  s_a3812cd013d54e::t_59e543185475a6 25,37-40,131-153
+  s_a3812cd013d54e::t_a6f57efb625e58 154
+AGENTS.md
+  s_a3812cd013d54e::t_59e543185475a6 5,7,10
+platform/crates/protocol/tests/records.rs
+  s_a3812cd013d54e::t_59e543185475a6 234,245-250,259-384
+  s_a3812cd013d54e::t_264efc514b17b7 385
+deploy/helm/files/node/start.py
+  s_a3812cd013d54e::t_59e543185475a6 1-189
+gateway/apiserver/src/operations.rs
+  s_a3812cd013d54e::t_59e543185475a6 212-223,263-268,270-279,286,289,295-305,361-370,423-437,440-453,456-457,477,479-486,488,490-500,503-512,522-526,529,539-541,550-556,738-811,831-869,930-999
+recipes/adx-run/e2e/activator_workload.py
+  s_a3812cd013d54e::t_59e543185475a6 1-34
+recipes/adx-run/deploy/README.md
+  s_a3812cd013d54e::t_59e543185475a6 1-73
+platform/adxlet/tests/reconciliation/failure_domains.rs
+  s_a3812cd013d54e::t_59e543185475a6 466
+gateway/src/ingress/environment_files.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-5,7,14-15,20,22-23,35,37-39,44,51,53-54,56
+platform/sdk/environment/python/adx_environment/pty.py
+  s_a3812cd013d54e::t_59e543185475a6 199-200
+afs/src/node/rpc/data.rs
+  s_a3812cd013d54e::t_59e543185475a6 271,1614,1619,1623-1632,1637,1641,1643,1646,1648-1654,1737-1738,1741-1743,1745,2699-2700,2702-2703,2708-2713,2715-2716,2721-2732
+recipes/adx-run/crates/core/src/activator.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-167
+afs/src/node/data_plane/hixl/export.rs
+  s_a3812cd013d54e::t_59e543185475a6 26,128-129
+  s_a3812cd013d54e::t_e6b9eda5d1c76c 130-131
+afs/tests/node_health_contract.rs
+  s_a3812cd013d54e::t_59e543185475a6 8,145-172,179-183
+platform/crates/core/src/scheduling.rs
+  s_a3812cd013d54e::t_59e543185475a6 537-549
+build/e2e/afs/acceptance/test_standard_driver.py
+  s_a3812cd013d54e::t_59e543185475a6 224,232-235,251-253
+gateway/apiserver/Cargo.toml
+  s_a3812cd013d54e::t_59e543185475a6 21
+platform/api/openapi/environment.yaml
+  s_a3812cd013d54e::t_59e543185475a6 36-37,145-255,273,424-431,445-462,470-473,503-512,516-520,523-525,529-531,620-621,1668-1673,1690-1706,1730,1734-1747,1810-1834,1908-1920,2011-2031,2086-2159
+platform/adxlet/src/bin/adxlet.rs
+  s_a3812cd013d54e::t_59e543185475a6 670-680,683,693,705,775-778,794-799
+platform/sdk/environment/python/tests/unit/test_resumable_upload.py
+  s_a3812cd013d54e::t_59e543185475a6 1-115
+afs/src/node/rpc/peer/owner_hixl/read_session.rs
+  s_a3812cd013d54e::t_59e543185475a6 373-374,378-384
+afs/src/bin/afs-node.rs
+  s_a3812cd013d54e::t_59e543185475a6 16,23-24
+platform/adxlet/tests/node_reconciliation.rs
+  s_a3812cd013d54e::t_59e543185475a6 117-119,141-144,276,279,380,403,435-748
+gateway/apiserver/src/http.rs
+  s_a3812cd013d54e::t_59e543185475a6 3,6,54-55,262-276,278-283,285,287-304,312-321,350-375,437,445-449,462,503-509,580-586,591-599,629-638,641-647,653,662-667,669,1050-1162,1254-1261,1291-1296,1311-1315,1320-1321,1331,1344-1345,1349-1350,1359-1366,1563-1569,1575,1607-1625,1870-1934,2059,2061,2072-2073,2081,2088-2108,2423,2580-2678
+platform/coordinator/src/lib.rs
+  s_a3812cd013d54e::t_59e543185475a6 12,83
+platform/coordinator/src/rpc/resume.rs
+  s_a3812cd013d54e::t_59e543185475a6 20-36,96-109,211,213-217,226-233,238,240,269,295
+recipes/adx-run/gateway/src/ssh/tests.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-86
+afs/src/node/rpc/peer/owner_hixl/write_budget.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-142
+recipes/adx-run/cli/src/lib.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-431
+platform/sdk/environment/python/adx_environment/environment_api.py
+  s_a3812cd013d54e::t_59e543185475a6 816-818,1009
+recipes/adx-run/crates/core/src/probes.rs
+  s_a3812cd013d54e::t_59e543185475a6 1-144
+Cargo.lock
+  s_a3812cd013d54e::t_c7147e39494bf9 41,64,99,115,185,189,210,235,240,301,347,979,1281,1375,1392-1399,1401,1403-1406,1410-1411,1413,1415-1417,1421-1422,1424,1426-1427,1431-1432,1434,1776,2581,3586-3587,3591,3731,3794,4022,4137-4138,4142-4143,4145,4147-4148,4152-4153,4155,4157-4159,4163-4164,4166,4168-4170,5042
+recipes/adx-run/Cargo.lock
+  s_a3812cd013d54e::t_2934a5046dac26 1-4484
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4778b685f1f3bc51b3ef6421a690b8a425eb3f9d",
+  "prompts": {},
+  "sessions": {
+    "s_a3812cd013d54e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a167bf-f21f-7162-b623-da7daeda4712",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_59e543185475a6": 526
+  }
+}
