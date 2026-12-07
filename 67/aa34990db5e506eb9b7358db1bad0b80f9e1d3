@@ -1,0 +1,31 @@
+afs/src/node/vfs/dfs/tests/write_pipeline_ops.rs
+  s_a3812cd013d54e::t_27c79153352ae3 427-439
+gateway/apiserver/src/operations.rs
+  s_a3812cd013d54e::t_905e7fbe3b226c 187-188,198,287,584,610
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "67aa34990db5e506eb9b7358db1bad0b80f9e1d3",
+  "prompts": {},
+  "sessions": {
+    "s_a3812cd013d54e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a167bf-f21f-7162-b623-da7daeda4712",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_27c79153352ae3": 12,
+    "t_548bcc75cb06ea": 7,
+    "t_751a7f47237e13": 523,
+    "t_7ad5463a9d9df6": 7,
+    "t_842f4e9661db98": 523,
+    "t_905e7fbe3b226c": 12,
+    "t_97332356ef8b0e": 7,
+    "t_e302d3684340c0": 522
+  }
+}
