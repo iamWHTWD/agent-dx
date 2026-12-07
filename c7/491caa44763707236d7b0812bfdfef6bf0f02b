@@ -1,0 +1,46 @@
+platform/coordinator/src/storage/upgrade.rs
+  s_a3812cd013d54e::t_842f4e9661db98 178-179
+  s_a3812cd013d54e::t_97332356ef8b0e 171-177,180-181
+platform/coordinator/tests/storage/dormancy.rs
+  s_a3812cd013d54e::t_842f4e9661db98 532
+platform/api/http/node-upgrades.md
+  s_a3812cd013d54e::t_842f4e9661db98 158
+  s_a3812cd013d54e::t_751a7f47237e13 159-164
+  s_a3812cd013d54e::t_97332356ef8b0e 63
+platform/coordinator/tests/on_demand/source_session.rs
+  s_a3812cd013d54e::t_548bcc75cb06ea 385,391,394-406,437,448-473,528-532,555-558
+  s_a3812cd013d54e::t_7ad5463a9d9df6 598-618
+platform/coordinator/src/storage/node_retirement.rs
+  s_a3812cd013d54e::t_842f4e9661db98 138,195-196
+  s_a3812cd013d54e::t_97332356ef8b0e 50-53,56,134-137,170-177,193-194,197-199,201-202,204-216,219,222,224-226,228-229,233-234,248-249,254
+  s_a3812cd013d54e::t_7ad5463a9d9df6 247
+  s_12eb77bd9ec1bc::t_d5056f7ffdb18c 236-246
+platform/coordinator/src/rpc/upgrade.rs
+  s_a3812cd013d54e::t_97332356ef8b0e 1384,1395
+platform/coordinator/src/rpc/node_retirement.rs
+  s_a3812cd013d54e::t_97332356ef8b0e 66,81,85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c7491caa44763707236d7b0812bfdfef6bf0f02b",
+  "prompts": {},
+  "sessions": {
+    "s_12eb77bd9ec1bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a12f19-54fd-7f73-8c69-dc8ce5c94dcc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    },
+    "s_a3812cd013d54e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a167bf-f21f-7162-b623-da7daeda4712",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}
