@@ -1,0 +1,79 @@
+platform/api/proto/README.md
+  s_eafca3eb957953::t_2efd89b7b125f0 121-126
+platform/coordinator/tests/rpc.rs
+  s_eafca3eb957953::t_a3ef356671f11e 513,3061
+platform/adxlet/src/bin/adxlet.rs
+  s_eafca3eb957953::t_e5f5493c689e1e 547
+platform/api/openapi/autoscaling.yaml
+  s_eafca3eb957953::t_597216fd95d14d 109-148
+platform/crates/protocol/tests/scheduling.rs
+  s_eafca3eb957953::t_c472402540b17c 6-30,201
+  s_eafca3eb957953::t_64d1ae2d2df998 5
+docs/deployment/coordinator-autoscaling.md
+  s_eafca3eb957953::t_597216fd95d14d 170-173,187-198
+platform/adxlet/src/node_reconciliation/reporting.rs
+  s_eafca3eb957953::t_6d899fc9dd68f8 27-31
+  s_eafca3eb957953::t_6f94cd06f9efb5 32-37,39-44,190
+  s_eafca3eb957953::t_b861e050a5ab01 38,227-228,288
+platform/coordinator/src/rpc/autoscaling.rs
+  s_eafca3eb957953::t_6d899fc9dd68f8 15-18,54-56,59-70,248-253
+  s_eafca3eb957953::t_779e6ff5b5b48d 175-247,254-314
+  s_eafca3eb957953::t_b1ed215497c65a 4-14,19-53,57-58,71-102,120-125
+platform/adxlet/tests/resource_reporting.rs
+  s_eafca3eb957953::t_3f20451bff3120 7,147-150,160-161,165-172,175-182,187,190-195,200-210,224-228
+  s_eafca3eb957953::t_5785e64619b14f 162-164,173-174,183-186,188-189,196-199,211-223,470-474
+  s_eafca3eb957953::t_8e1fd871ac3e1d 229-230
+platform/adxlet/tests/resources.rs
+  s_eafca3eb957953::t_34bffe5609837a 425
+platform/adxlet/src/lib.rs
+  s_eafca3eb957953::t_6d899fc9dd68f8 920
+  s_eafca3eb957953::t_de6de89563492c 35,492,498-522,528,686,919,921,925-936,941,975-983,986-989,994,998-1007,1013-1014
+  s_eafca3eb957953::t_4f5c4fde0e2fac 922-924,990-993,995-997
+platform/coordinator/tests/on_demand.rs
+  s_eafca3eb957953::t_6d899fc9dd68f8 1180-1184,1211-1214
+  s_eafca3eb957953::t_597216fd95d14d 1179,1185-1210
+platform/coordinator/tests/rpc/network.rs
+  s_eafca3eb957953::t_a3ef356671f11e 92,272
+platform/api/proto/environment.proto
+  s_eafca3eb957953::t_041036a83b350a 141-167
+platform/coordinator/src/autoscaling.rs
+  s_eafca3eb957953::t_b1ed215497c65a 83-88
+platform/coordinator/tests/rpc/local_first.rs
+  s_eafca3eb957953::t_a3ef356671f11e 74,394,693,1043,1438,1972,2363,2636
+platform/coordinator/tests/rpc/volumes.rs
+  s_eafca3eb957953::t_a3ef356671f11e 196,530
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "664772023c7b83a4edde6690b58b70cfc66aa180",
+  "prompts": {},
+  "sessions": {
+    "s_eafca3eb957953": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c97b-7c73-77c0-a816-e5d95da13a2e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_041036a83b350a": 156,
+    "t_2efd89b7b125f0": 156,
+    "t_34bffe5609837a": 156,
+    "t_3f20451bff3120": 18,
+    "t_4f5c4fde0e2fac": 18,
+    "t_5785e64619b14f": 18,
+    "t_597216fd95d14d": 18,
+    "t_6d899fc9dd68f8": 156,
+    "t_6f94cd06f9efb5": 18,
+    "t_779e6ff5b5b48d": 18,
+    "t_a3ef356671f11e": 18,
+    "t_b1ed215497c65a": 18,
+    "t_b861e050a5ab01": 18,
+    "t_c472402540b17c": 156,
+    "t_de6de89563492c": 18,
+    "t_e5f5493c689e1e": 18
+  }
+}
