@@ -1,0 +1,234 @@
+platform/coordinator/src/rpc/node_directory.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 1-180
+platform/coordinator/src/rpc/collection.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 22,58-60,108,110-113,167-273
+  s_a3812cd013d54e::t_c0466b392f67d6 274-275
+deploy/helm/tests/test_charts.py
+  s_a3812cd013d54e::t_1daa5742d846b6 128-151
+platform/coordinator/src/rpc/node_retirement.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 54,120
+gateway/src/ingress/route_store_scale_tests.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 1-139
+platform/coordinator/src/rpc.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 7-9,29,588-590,611,734-755,757-772,951-953,1008,1022,1149,1263,1565,1646,1932,2020,2168,2296,2400,2430,2471-2476,2494-2500,2520-2523,2558-2566,2638,3183-3190,3203,3249-3253,3258-3265,3274,3287-3294,3368-3634,3643-3646
+build/config/examples/deployment-coordinator.yaml
+  s_a3812cd013d54e::t_1daa5742d846b6 16-17
+platform/coordinator/src/rpc/inspect_node_tests.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 96,259-325
+gateway/src/ingress/route_store.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 5,27-31,44-46,72-146,149-162,168-169,177-182,188-189,195-200,209,253,258,271,276,292-298
+platform/coordinator/src/rpc/recovery.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 666-669,673
+platform/coordinator/src/rpc/stack_safety_tests.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 81-82
+platform/runtime/execd/tests/entrypoint_ready.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 84,87
+gateway/src/ingress/server.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 1,7,274,1559-1562,1568,2420-2426,2428-2436,2445-2448,2764,3497,3759
+README.md
+  s_a3812cd013d54e::t_1daa5742d846b6 261
+gateway/src/ingress/mod.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 26-28,39-41
+platform/coordinator/src/rpc/claims.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 14,27,32,53,159,217,297,299-300,470-493,541-542,544-574
+deploy/helm/values.yaml
+  s_a3812cd013d54e::t_1daa5742d846b6 127-128
+platform/coordinator/src/memory.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 1-770
+platform/coordinator/src/rpc/authoritative_recovery.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 1-319
+gateway/src/ingress/http_pool.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 6,96,105-106,112-117,178,187,212,216,291,339,393-452,455-475,479-490,496-497,510-511,540-550,552-561,565-569,571-576,579-587,589-593,595-660,1193-1196
+docs/development/digitalmate-gateway-migration-plan.md
+  s_a3812cd013d54e::t_1daa5742d846b6 1-23
+build/bench/traffic_sampler.sh
+  s_a3812cd013d54e::t_1daa5742d846b6 1-61
+platform/coordinator/src/bin/adx-coordinator.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 1-7,36-37,204-220,357,382,477-481,496-502
+docs/testing/data-plane-contention.md
+  s_a3812cd013d54e::t_1daa5742d846b6 1-144
+docs/testing/route-publication.md
+  s_a3812cd013d54e::t_1daa5742d846b6 39-42
+platform/coordinator/src/published_metrics.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 65-79
+platform/coordinator/src/rpc/memory_tests.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 1-68
+platform/coordinator/src/rpc/volumes.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 334,384,594
+platform/coordinator/src/rpc/resume.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 218,274
+docs/testing/node-index.md
+  s_a3812cd013d54e::t_1daa5742d846b6 1-96
+gateway/tests/mock_e2e.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 949-982
+recipes/adx-run/cli/src/http.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 2,56-59,81,122-127
+recipes/adx-run/e2e/tests/test_activator_driver.py
+  s_a3812cd013d54e::t_1daa5742d846b6 177-178
+docs/architecture/repository-layout.html
+  s_a3812cd013d54e::t_1daa5742d846b6 110
+build/config/examples/coordinator.json
+  s_a3812cd013d54e::t_1daa5742d846b6 38-41
+recipes/adx-run/deploy/helm/README.md
+  s_a3812cd013d54e::t_1daa5742d846b6 11-12
+recipes/adx-run/gateway/tests/agent_ingress_stack.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 177
+platform/coordinator/src/routes/directory_history.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 1,4-11,29-64,74-94,164,169,171,176-179,191-198,216-280,306-733
+recipes/adx-run/activator/README.md
+  s_a3812cd013d54e::t_1daa5742d846b6 15,171
+platform/coordinator/src/storage/publication.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 452,507,532-535,538
+deploy/helm/values.schema.json
+  s_a3812cd013d54e::t_1daa5742d846b6 147-149
+gateway/src/common/traffic_tests.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 1-13,27-29,37-39,60,165-352
+gateway/src/node/health.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 56-57
+platform/coordinator/Cargo.toml
+  s_a3812cd013d54e::t_1daa5742d846b6 13-16,42-45,57
+platform/coordinator/src/lib.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 15
+platform/coordinator/src/rpc/checkpoint_cleanup.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 8
+recipes/adx-run/README.md
+  s_a3812cd013d54e::t_1daa5742d846b6 177-178,224,231
+deploy/helm/README.md
+  s_a3812cd013d54e::t_1daa5742d846b6 27-38
+platform/coordinator/src/rpc/artifacts.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 11
+platform/coordinator/src/rpc/metrics.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 26,38-49
+  s_a3812cd013d54e::t_e50ee691f38628 50-52
+platform/coordinator/src/rpc/publication_tests.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 178-179,202-203
+recipes/adx-run/gateway/src/agent_access.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 58-72,123,126,145-170
+  s_a3812cd013d54e::t_56d02071507e92 171
+recipes/adx-run/gateway/src/agent_api_tests.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 230,439,543,546-547,555-556,559-561,572,760,779,834,866,882,903-949,953,1033-1043,1047,1081-1082,1095-1096,1100,1106,1108-1109,1111-1113,1136,1139-1141,1149,1151-1152,1155-1158,1179-1182,1187-1197,1214,1679,1719,1779,1900
+deploy/helm/templates/common/_config.tpl
+  s_a3812cd013d54e::t_1daa5742d846b6 4-6
+docs/testing/data-plane-contention-results.md
+  s_a3812cd013d54e::t_1daa5742d846b6 1-135
+platform/coordinator/src/routes.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 13-16,49-51,55-174,199-201,205,214-221,275-281,303,309,311-312,365-369,371-374,390-398,400-403,425,433,480,482-483,498-500,580-589,742-744,752,832-895,969-1122
+platform/coordinator/src/storage/catalog.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 94-96,851-865,901-951
+  s_a3812cd013d54e::t_1c2578aea91208 7,9,12,29
+  s_45ecb32654dc9c::t_2361bf3035cb13 952
+recipes/adx-run/cli/src/lib.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 12-13,182-190,384
+gateway/src/common/traffic_sampling_bench.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 1-323
+platform/coordinator/src/metrics.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 2-7,10-16,19,24-42,48,54,108-110,133-544
+platform/coordinator/src/rpc/lifecycle/node_index.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 1-202,211-563
+  s_a3812cd013d54e::t_1c2578aea91208 203-210
+recipes/adx-run/cli/tests/management.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 13,16,27,60,100
+afs/src/node/vfs/dfs/tests/write_pipeline_ops/unlinked.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 52,55-64,90,124,138,185,212,255,279,333-334,340,362,368,428
+gateway/src/common/traffic.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 1-2,5,7-8,12-15,29-43,45-48,50-58,61-72,76-106,110,114-184,186-192,194-210,214-215,220-229,332-335
+platform/coordinator/src/rpc/autoscaling.rs
+  s_a3812cd013d54e::t_1c2578aea91208 9,11-13,15,17,43-47,57,84-92,205,209,262,326,376
+  s_a3812cd013d54e::t_bfba5222219c8d 14
+platform/coordinator/src/rpc/snapshot_preparation.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 219
+platform/coordinator/src/rpc/commit_apply.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 61-67,139
+platform/coordinator/src/rpc/upgrade.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 1705-1706,2015
+platform/coordinator/src/storage.rs
+  s_a3812cd013d54e::t_1c2578aea91208 4
+docs/deployment/standalone.md
+  s_a3812cd013d54e::t_1daa5742d846b6 85-103
+gateway/src/ingress/extension.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 6-10,31
+gateway/src/ingress/http_pool_maintenance_tests.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 1-238
+gateway/README.md
+  s_a3812cd013d54e::t_1daa5742d846b6 24,115-132,149-151,584-609
+platform/coordinator/src/rpc/authoritative_recovery_tests.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 1-251
+platform/coordinator/src/rpc/commit_preflight.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 83-89
+recipes/adx-run/cli/README.md
+  s_a3812cd013d54e::t_1daa5742d846b6 39,58
+build/config/examples/deployment.yaml
+  s_a3812cd013d54e::t_1daa5742d846b6 19-20
+deploy/helm/templates/node/public-egress.yaml
+  s_a3812cd013d54e::t_1daa5742d846b6 2
+build/config/examples/deployment-standalone-managed-redis.yaml
+  s_a3812cd013d54e::t_1daa5742d846b6 22-23
+docs/testing/node-lifecycle.md
+  s_a3812cd013d54e::t_1daa5742d846b6 25-26
+gateway/src/ingress/auth.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 16,128-162,453-488
+  s_a3812cd013d54e::t_2a9414307a4f01 489
+platform/coordinator/src/rpc/lifecycle.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 8-10,66-75,113,145,188,908-926
+  s_a3812cd013d54e::t_1c2578aea91208 45
+  s_45ecb32654dc9c::t_fea6b14894ac0a 927-928
+recipes/adx-run/deploy/README.md
+  s_a3812cd013d54e::t_1daa5742d846b6 11-16
+deploy/helm/templates/node/control-egress.yaml
+  s_a3812cd013d54e::t_1daa5742d846b6 2
+recipes/adx-run/gateway/src/extension.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 9,11,13,53,58-70,147,150-151,183
+platform/coordinator/tests/on_demand/source_session.rs
+  s_a3812cd013d54e::t_31f51cebe9d386 426-428
+recipes/adx-run/e2e/activator.py
+  s_a3812cd013d54e::t_1daa5742d846b6 96,102,284
+recipes/adx-run/cli/tests/http.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 5-6,8,12,34-35,42-45,70,73-74,115-116
+docs/architecture/repository-layout.md
+  s_a3812cd013d54e::t_1daa5742d846b6 158
+platform/coordinator/src/memory_service.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 1-86
+gateway/src/node/server.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 60,179
+docs/testing/data-plane-contention-measurements.csv
+  s_a3812cd013d54e::t_1daa5742d846b6 1-61
+gateway/src/ingress/route_store_tests.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 1-140
+platform/coordinator/src/rpc/scheduling.rs
+  s_a3812cd013d54e::t_1daa5742d846b6 291,369,371
+recipes/adx-run/deploy/helm/values.yaml
+  s_a3812cd013d54e::t_1daa5742d846b6 13
+Cargo.lock
+  s_a3812cd013d54e::t_1b06419e241170 101-103
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "cfe15050c1ebc3671693ee1876ec7c45f89d8b63",
+  "prompts": {},
+  "sessions": {
+    "s_45ecb32654dc9c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a07ff8-11f8-7da1-ad48-dd11558322df",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    },
+    "s_a3812cd013d54e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a167bf-f21f-7162-b623-da7daeda4712",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1c2578aea91208": 531,
+    "t_1daa5742d846b6": 531,
+    "t_31f51cebe9d386": 531,
+    "t_93502629709486": 531,
+    "t_e0d41cd50658e0": 531
+  }
+}
