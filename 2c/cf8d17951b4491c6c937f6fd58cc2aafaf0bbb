@@ -1,0 +1,22 @@
+afs/src/node/rpc/peer/owner_hixl/tests.rs
+  s_a3812cd013d54e::t_8f31e36aa6c7f3 2953-2954,2960
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2ccf8d17951b4491c6c937f6fd58cc2aafaf0bbb",
+  "prompts": {},
+  "sessions": {
+    "s_a3812cd013d54e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a167bf-f21f-7162-b623-da7daeda4712",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_8f31e36aa6c7f3": 561
+  }
+}
