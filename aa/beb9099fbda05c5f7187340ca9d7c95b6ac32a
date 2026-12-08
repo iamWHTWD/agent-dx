@@ -1,0 +1,243 @@
+platform/api/openapi/environment.yaml
+  s_a3812cd013d54e::t_7fffa427f2a529 1648-1654
+docs/architecture/repository-layout.md
+  s_a3812cd013d54e::t_7fffa427f2a529 158
+gateway/src/ingress/server.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 312
+gateway/apiserver/README.md
+  s_a3812cd013d54e::t_7fffa427f2a529 95-100
+platform/coordinator/src/storage/upgrade.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 458-459
+platform/coordinator/src/autoscaling.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 83-88
+platform/api/proto/README.md
+  s_a3812cd013d54e::t_7fffa427f2a529 121-126,256-258
+platform/runtime/execd/tests/tunnel_recovery.py
+  s_a3812cd013d54e::t_7fffa427f2a529 1-195
+platform/coordinator/src/rpc.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 98-125,2329-2330
+platform/sdk/environment/python/adx_environment/tunnel_protocol.py
+  s_a3812cd013d54e::t_7fffa427f2a529 20-21,32-36
+  s_a3812cd013d54e::t_fb393ebcd6fb72 37-38
+gateway/apiserver/src/environment_directory.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 54-56,1108
+platform/crates/protocol/src/directory.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 1-381
+platform/coordinator/src/rpc/autoscaling.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 4-97,124-129,236,476-672
+.buildkite/README.md
+  s_a3812cd013d54e::t_7fffa427f2a529 338,340-341
+build/e2e/tests/test_sdk_surface.py
+  s_a3812cd013d54e::t_7fffa427f2a529 65-66
+platform/adxlet/src/lib.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 3-5,38,495,501-525,531,696,929-946,951,985-1009,1012-1029
+platform/api/proto/directory-sync.md
+  s_a3812cd013d54e::t_7fffa427f2a529 1-110
+platform/coordinator/tests/rpc/volumes.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 197,531
+platform/coordinator/src/routes/directory_retirement_tests.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 1-179
+platform/coordinator/src/storage.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 2120,2127,2129,2186
+gateway/src/ingress/coordinator_routes.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 413-414
+platform/adxlet/src/node_reconciliation/reporting.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 27-47,193,230-231,291
+platform/adxlet/src/sandboxd.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 893-895,2090-2095
+platform/crates/core/src/execution.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 528-530,540-542,731-737
+  s_a3812cd013d54e::t_190fdf2932b3ef 738-739
+platform/crates/protocol/src/execution.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 405,451
+platform/sdk/environment/python/adx_environment/environment_api.py
+  s_a3812cd013d54e::t_7fffa427f2a529 47,217-245,420,491-492,646-651,794-795,825-826,843-847,870-871
+platform/sdk/environment/python/tests/test_transport_direct.py
+  s_a3812cd013d54e::t_7fffa427f2a529 1763,1767,1860,1863
+platform/coordinator/tests/storage/transport_recovery.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 82,86-87,442-455
+  s_a3812cd013d54e::t_1f3a1792b6f469 456
+platform/crates/protocol/src/lib.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 4
+platform/runtime/execd/src/bin/adx-execd.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 49
+platform/coordinator/tests/rpc/node_retirement.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 90-99
+platform/sdk/environment/python/README.md
+  s_a3812cd013d54e::t_7fffa427f2a529 47-82,633-687
+  s_a3812cd013d54e::t_b95d147c2b1055 688
+gateway/apiserver/src/clients/environment_watch.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 25-99,101,144-145,463,465,625-634,643-672,679,688,702,705,713,717,809-813,882-885
+afs/src/node/external_chunk/tests.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 1228-1233
+docs/architecture/repository-layout.html
+  s_a3812cd013d54e::t_7fffa427f2a529 110
+gateway/apiserver/src/clients/watch_lifecycle_tests.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 89-90,174-234
+  s_a3812cd013d54e::t_3bf710c53a842b 235
+platform/adxlet/tests/resource_reporting.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 7,147-150,160-230,470-475
+gateway/apiserver/tests/create_replay.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 107-150
+  s_a3812cd013d54e::t_affca158a16cd7 106
+platform/coordinator/tests/on_demand/source_session.rs
+  s_a3812cd013d54e::t_0bc71f4db6aed7 1273-1280
+  s_a3812cd013d54e::t_7fffa427f2a529 454-460,468-477,479-483
+platform/adxlet/src/upgrade_heartbeat_tests.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 1-104
+gateway/apiserver/src/http.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 506
+platform/coordinator/tests/rpc/local_first.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 74,394,694,1048,1184,1199,1266,1295,1330,1366,1371,1384,1409,1448,1982,2374,2647,3501-3513
+  s_a3812cd013d54e::t_3f5fe0bc54191b 3514
+platform/runtime/execd/src/runtime/tunnel.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 63-64,73-74,198-204,838,870,882-883,889-897,1544-1551,1584,1592-1593,1619,1668,1707-1708,1711,1818,1972,2108,3617-3630,4046,4382-4383,4676-4677
+gateway/apiserver/src/environment_service.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 828-830,1157,1180
+platform/coordinator/src/metrics.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 350,352,355
+build/e2e/sdk_surface.py
+  s_a3812cd013d54e::t_7fffa427f2a529 28,81
+platform/crates/protocol/tests/records.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 73
+platform/sdk/environment/python/tests/unit/test_control_read_retry.py
+  s_a3812cd013d54e::t_7fffa427f2a529 1-221
+platform/coordinator/tests/on_demand.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 833-840,856-870,1244-1279
+platform/runtime/execd/src/runtime/mod.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 58-64
+afs/src/node/vfs/dfs/tests/write_pipeline_ops.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 213-230,445,586,1048
+platform/sdk/environment/python/tests/test_tunnel_recovery.py
+  s_a3812cd013d54e::t_7fffa427f2a529 1-245
+platform/sdk/environment/python/tests/unit/test_create_request.py
+  s_a3812cd013d54e::t_7fffa427f2a529 151-222
+recipes/adx-run/cli/README.md
+  s_a3812cd013d54e::t_7fffa427f2a529 39,58
+gateway/src/ingress/auth.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 128-129,134-136,457-478
+platform/adxlet/src/bin/adxlet.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 547
+platform/adxlet/tests/resources.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 425
+platform/api/http/environment-create.md
+  s_a3812cd013d54e::t_7fffa427f2a529 26-41
+docs/deployment/coordinator-autoscaling.md
+  s_a3812cd013d54e::t_7fffa427f2a529 179-182,194-216
+platform/api/openapi/autoscaling.yaml
+  s_a3812cd013d54e::t_7fffa427f2a529 107-109,111-152
+platform/coordinator/src/rpc/cloning.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 84-92,395-411,413
+  s_a3812cd013d54e::t_999eb819924e4c 412,414
+gateway/apiserver/src/clients/environment_receive_tests.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 1-211
+gateway/apiserver/src/contract.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 145,820-829,1035-1043
+platform/api/proto/environment_types.proto
+  s_a3812cd013d54e::t_7fffa427f2a529 213
+platform/coordinator/src/rpc/upgrade.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 876,885-889,2053-2055,2059-2062,2067-2071,2074
+platform/coordinator/tests/rpc.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 513,2474,3156
+docs/development/python-checks.md
+  s_a3812cd013d54e::t_7fffa427f2a529 52-55
+platform/coordinator/tests/storage/node_retirement.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 188,200
+platform/sdk/environment/python/adx_environment/tunnel_client.py
+  s_a3812cd013d54e::t_7fffa427f2a529 50,175-190,215,255-261,415,478,542,611-612,627-628,641-645,647,650,709-767,792-794,810-823,826-832,834-836,887-888,902-906,953-954,1256-1271,1273,1275,1277-1281,1287,1290-1299,1301-1307,1310,1312-1313,1317-1357,1359-1404,1406-1443,1445-1485,1487-1568,1575,1578-1598,1602-1605,1607-1611
+docs/testing/sdk-e2e-coverage.md
+  s_a3812cd013d54e::t_7fffa427f2a529 7,14,22,29-32,38
+gateway/apiserver/tests/contract.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 645-688
+  s_a3812cd013d54e::t_c1265fb825fc7f 644
+platform/sdk/environment/python/tests/test_tunnel_client.py
+  s_a3812cd013d54e::t_7fffa427f2a529 12,14,23,28-40,42-45,47-67,73-86,118-128,131-136,184-185,218-219,232,304-305,576-602,621,639,668,689,693,766-767,793,881-884,893,997,1003,1008,1201-1204,1214-1215,1300-1301
+recipes/adx-run/deploy/helm/values.yaml
+  s_a3812cd013d54e::t_7fffa427f2a529 13
+platform/sdk/environment/python/tests/unit/test_direct_environment_failure.py
+  s_a3812cd013d54e::t_7fffa427f2a529 113-114,116-122
+platform/sdk/environment/README.md
+  s_a3812cd013d54e::t_7fffa427f2a529 140-143
+platform/crates/protocol/tests/scheduling.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 6-30,201
+  s_a3812cd013d54e::t_210b06f4a2693c 5
+platform/coordinator/Cargo.toml
+  s_a3812cd013d54e::t_7fffa427f2a529 18
+platform/runtime/execd/tests/tunnel_startup.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 1-49
+recipes/adx-run/deploy/helm/README.md
+  s_a3812cd013d54e::t_7fffa427f2a529 12
+docs/testing/reverse-tunnel-concurrency.md
+  s_a3812cd013d54e::t_7fffa427f2a529 1-262
+gateway/apiserver/src/clients/environment_watch_tests.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 259,883-996
+  s_a3812cd013d54e::t_fa7d024a46a88f 997-998
+gateway/apiserver/src/clients.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 249,251-260,273-276
+platform/coordinator/src/routes/directory_history.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 1-2,13,20-67,71-73,78-91,95-97,125,137,151,154-168,173-174,183,186,193,201,203,205-209,213-281,287,291-292,294-302,304-305,307-319,325-333,335,369-370,411-412,418,421-422,426-631,633,636-639,643-646,654-700,718,727-729,738-741,744-753,758,783-821,857,864,900-906,909-913,920-926,928-932,943,966-970,974-978,998,1015-1030,1039-1042,1044,1054,1065-1071,1073,1084-1087,1108-1110,1114,1127-1136,1142-1145,1169-1172,1175-1181,1187,1199,1210,1212-1214,1218
+platform/sdk/environment/python/adx_environment/_transport.py
+  s_a3812cd013d54e::t_7fffa427f2a529 35,248-251,315-369,376-379,385,417,423,730,743,759,782,906-925,928
+gateway/apiserver/docs/environment-lifecycle-api.md
+  s_a3812cd013d54e::t_7fffa427f2a529 95,258
+build/e2e/functional_data_plane.py
+  s_a3812cd013d54e::t_7fffa427f2a529 210-218
+docs/deployment/no-tls.md
+  s_a3812cd013d54e::t_7fffa427f2a529 66
+platform/coordinator/tests/storage/dormancy.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 477,481,489,493,504,556,690
+platform/adxlet/src/upgrade.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 628-631
+platform/runtime/execd/tests/tunnel_concurrency.py
+  s_a3812cd013d54e::t_7fffa427f2a529 1-211
+platform/sdk/environment/python/tests/test_tunnel_protocol.py
+  s_a3812cd013d54e::t_7fffa427f2a529 77
+platform/sdk/environment/python/tests/unit/test_lifecycle.py
+  s_a3812cd013d54e::t_7fffa427f2a529 404,407,458,461
+platform/api/proto/routes.proto
+  s_a3812cd013d54e::t_7fffa427f2a529 61,69-78
+  s_a3812cd013d54e::t_fe30909233703d 79
+recipes/adx-run/deploy/README.md
+  s_a3812cd013d54e::t_7fffa427f2a529 15
+platform/coordinator/tests/rpc/network.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 92,272
+recipes/adx-run/activator/README.md
+  s_a3812cd013d54e::t_7fffa427f2a529 15
+recipes/adx-run/README.md
+  s_a3812cd013d54e::t_7fffa427f2a529 177,179-181,233
+recipes/adx-run/gateway/src/agent_api_tests.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 1071-1084,1086-1092,1094-1105,1107-1112,1114-1135,1137-1142,1153-1155,1188,1199-1201,1230-1232
+platform/api/proto/environment.proto
+  s_a3812cd013d54e::t_7fffa427f2a529 149-175
+platform/coordinator/tests/storage/publication_catalog.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 16,20-21,156,376-389
+  s_a3812cd013d54e::t_9848ee81f072c2 390
+platform/coordinator/src/routes.rs
+  s_a3812cd013d54e::t_7fffa427f2a529 52,57-58,73,87-93,98-104,113-114,117,128,130-135,182,200,209,234-238,253,266,275-278,280-293,320,322,415,419-420,455,458,479,487-493,498,500,502,760-766,770,798,853-855,884-886,1042-1044
+  s_a3812cd013d54e::t_318c125d40c130 1045
+Cargo.lock
+  s_a3812cd013d54e::t_a80ee35728bd17 90
+platform/sdk/environment/python/uv.lock
+  s_a3812cd013d54e::t_f03028e2a89419 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "aabeb9099fbda05c5f7187340ca9d7c95b6ac32a",
+  "prompts": {},
+  "sessions": {
+    "s_a3812cd013d54e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a167bf-f21f-7162-b623-da7daeda4712",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0bc71f4db6aed7": 550,
+    "t_7fffa427f2a529": 550,
+    "t_a8b4a0345bd36f": 550
+  }
+}
