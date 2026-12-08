@@ -1,0 +1,41 @@
+platform/coordinator/src/storage/upgrade.rs
+  s_a3812cd013d54e::t_eab260e63864aa 47-48
+  s_a3812cd013d54e::t_d142962587b51f 1052
+platform/coordinator/tests/storage/dormancy.rs
+  s_a3812cd013d54e::t_ab2424c48ff01f 732
+platform/coordinator/src/rpc/recovery.rs
+  s_a3812cd013d54e::t_d142962587b51f 605
+platform/coordinator/src/rpc/upgrade.rs
+  s_a3812cd013d54e::t_d142962587b51f 2870,3860
+  s_a3812cd013d54e::t_eab260e63864aa 329,335-339,349,360-365,369,2349,2353-2355,2392,2585,2587,3060,3171-3172,3235-3241,3539-3544
+  s_a3812cd013d54e::t_170052a9467add 2586
+platform/coordinator/tests/on_demand/retarget.rs
+  s_a3812cd013d54e::t_ab2424c48ff01f 223-234,238-239,276,279-280,288-294,300-305,309,320,324-331,350-353,535,688,731,1673,1841
+  s_a3812cd013d54e::t_7b33af0345dfda 295-299,321-323
+platform/api/http/node-upgrades.md
+  s_a3812cd013d54e::t_d142962587b51f 180-187
+platform/coordinator/src/rpc/scheduling.rs
+  s_a3812cd013d54e::t_eab260e63864aa 344,352,360-365,413
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "88249a5ac76560e14287807db6ff9c66a16a8ebc",
+  "prompts": {},
+  "sessions": {
+    "s_a3812cd013d54e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a167bf-f21f-7162-b623-da7daeda4712",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_7b33af0345dfda": 14,
+    "t_ab2424c48ff01f": 14,
+    "t_d142962587b51f": 542,
+    "t_eab260e63864aa": 542
+  }
+}
