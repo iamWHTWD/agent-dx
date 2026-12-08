@@ -8,6 +8,7 @@ platform/api/http/node-upgrades.md
   s_a3812cd013d54e::t_ee41194d7d9d37 183-185
   s_a3812cd013d54e::t_f7c7c1be22fd48 180-182
   s_a3812cd013d54e::t_83cb81d582ca3a 195
+  s_a3812cd013d54e::t_f62b456bb27cfa 63
 platform/coordinator/tests/on_demand/source_session.rs
   s_a3812cd013d54e::t_71f7ca15972633 83-86,125-131,134-137,141-147
   s_a3812cd013d54e::t_173f0b862e8901 7-11,16-20,25,30-33,37-47,52-68,72-74,90-91,96,99,103-105,110-117,122,138-140,148-149,168-170,221-223
@@ -48,6 +49,7 @@ platform/coordinator/src/storage/upgrade.rs
   s_a3812cd013d54e::t_ebbbdd793e0d55 407,462,477
   s_a3812cd013d54e::t_71f7ca15972633 412-416,420,457-458,468-476,478-482
   s_a3812cd013d54e::t_25a4a919eed50f 893
+  s_a3812cd013d54e::t_f62b456bb27cfa 186-191
 platform/coordinator/src/storage/node_retirement.rs
   s_a3812cd013d54e::t_34a92311afc5da 13-16
   s_a3812cd013d54e::t_bd81b72bbf73d3 9-12,17-19,307
@@ -122,6 +124,7 @@ platform/coordinator/tests/on_demand.rs
     "t_71f7ca15972633": 18,
     "t_758c6354e486a3": 501,
     "t_795de1002d8660": 18,
+    "t_80dc0a568e97c8": 534,
     "t_9017a067149807": 501,
     "t_ac50f629a2f7a9": 18,
     "t_b93879084b768a": 18,
@@ -138,6 +141,7 @@ platform/coordinator/tests/on_demand.rs
     "t_e9df7c5041d759": 18,
     "t_ebbbdd793e0d55": 18,
     "t_ee41194d7d9d37": 18,
+    "t_f62b456bb27cfa": 534,
     "t_f7c7c1be22fd48": 18,
     "t_fbc2394c6cefb2": 501,
     "t_fc725132cd6bc0": 18,
