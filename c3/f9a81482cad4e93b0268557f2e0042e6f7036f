@@ -1,0 +1,30 @@
+platform/api/http/node-upgrades.md
+  s_a3812cd013d54e::t_7cd661d0e0c898 197-200
+platform/coordinator/src/rpc/upgrade.rs
+  s_a3812cd013d54e::t_a3d2920a85f9e5 1684-1686
+  s_a3812cd013d54e::t_7cd661d0e0c898 1682-1683,1687-1730,1732,1735
+platform/coordinator/tests/on_demand/source_session.rs
+  s_a3812cd013d54e::t_34f889eea9bfca 8-9,14-15,192-217
+  s_a3812cd013d54e::t_a3d2920a85f9e5 10-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c3f9a81482cad4e93b0268557f2e0042e6f7036f",
+  "prompts": {},
+  "sessions": {
+    "s_a3812cd013d54e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a167bf-f21f-7162-b623-da7daeda4712",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_34f889eea9bfca": 5,
+    "t_7cd661d0e0c898": 548,
+    "t_a3d2920a85f9e5": 548
+  }
+}
