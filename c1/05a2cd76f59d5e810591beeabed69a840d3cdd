@@ -1,0 +1,22 @@
+platform/runtime/execd/src/runtime/cmd/output_tests.rs
+  s_a3812cd013d54e::t_622b1aadb892ba 203-232
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c105a2cd76f59d5e810591beeabed69a840d3cdd",
+  "prompts": {},
+  "sessions": {
+    "s_a3812cd013d54e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a167bf-f21f-7162-b623-da7daeda4712",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_622b1aadb892ba": 544
+  }
+}
