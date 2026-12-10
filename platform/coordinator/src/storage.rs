@@ -23,6 +23,7 @@ mod recovery;
 pub use observability::{
     BusinessCounters, CreationResult, CreationSummary, InterruptionSummary, RecoveryState,
 };
+pub(crate) use recovery::scoped_migration_receiver;
 pub(crate) use recovery::validate_checkpoint_target;
 pub(crate) use recovery::{checkpoint_requirements, recovery_profile_requirements};
 pub use recovery::{LegacyCheckpointProof, LegacyCheckpointProofs};
@@ -1763,7 +1764,9 @@ impl Session {
             {
                 return Err(Error::Conflict);
             }
+            // A returning upgrade worker must see a persisted retirement fence.
             if self.store.connection.active_epoch.load(Ordering::Acquire) == self.epoch
+                && (previous.retirement.is_none() || previous.upgrade_pause.is_none())
                 && previous.address == address
                 && previous.proxy_address == proxy_address
                 && previous.session.as_ref().map(|s| &s.id) == session.as_ref().map(|s| &s.id)
@@ -1830,6 +1833,12 @@ impl Session {
                 .as_deref()
                 .map(decode::<UpgradeTask>)
                 .transpose()?;
+            if upgrade
+                .as_ref()
+                .is_some_and(|task| task.fences_retired_registration(&node.id))
+            {
+                return Err(Error::Conflict);
+            }
             if node_value.is_none() {
                 if let Some(raw) = retired_value.as_deref() {
                     let record = self
@@ -2108,15 +2117,16 @@ impl Session {
     }
 
     /// Add/remove only this task's pause. Restore uses the latest administrator
-    /// intent, including after a lost restore response or concurrent manual pause.
+    /// intent and availability from the current node session.
     pub async fn set_upgrade_node_scheduling(
         &self,
         task_id: &str,
         epoch: u64,
         id: &str,
         closed: bool,
+        available: bool,
     ) -> Result<StoredNode> {
-        self.update_node_scheduling(id, closed, !closed, Some((task_id, epoch)))
+        self.update_node_scheduling(id, closed, available, Some((task_id, epoch)))
             .await
     }
 
@@ -2173,7 +2183,7 @@ impl Session {
                     original_paused,
                 });
                 record.scheduling_paused = paused || original_paused;
-                record.node.available = !record.scheduling_paused;
+                record.node.available = available && !record.scheduling_paused;
             } else if let Some(marker) = &mut record.upgrade_pause {
                 let task = upgrade.as_ref().ok_or(Error::Conflict)?;
                 task.fence(&marker.task_id, marker.epoch)?;
